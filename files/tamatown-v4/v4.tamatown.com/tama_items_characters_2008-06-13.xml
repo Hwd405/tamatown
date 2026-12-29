@@ -1,0 +1,275 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+	<!-- tama_items_characters.xml -->
+
+	<!-- 2007/10/17 NAGAI Yûji Bankｹﾞｰﾑのｱｲﾃﾑ追加 -->
+	<!-- 2007/6/17-20 NAGAI Yûji v4.5ｷｬﾗ追加 -->
+	<!-- 2007/6/3-4,6/13,6/16 NAGAI Yûji STATIONｱｲﾃﾑ,OFFICEｱｲﾃﾑ追加, HOSPITAL/BANKｱｲﾃﾑ確認, POST OFFICEｱｲﾃﾑ追加 -->
+	<!-- 2007/5/13 NAGAI Yûji コメント削除・確認 -->
+	<!-- 2007/4/26,27 NAGAI Yûji item追加. -->
+	<!-- 2007/3/14 NAGAI Yûji xml構文仕様に準拠, LF保存. -->
+	<!-- 2007/2/6-14 NAGAI Yûji -->
+	<!-- 2006/12/21 安倍達也 テキスト修正 -->
+	<!-- 2006/12/15 安倍達也 テキスト修正 -->
+
+<tamagotchi_xml>
+
+<dataItems>
+
+	<!-- ******** Normal Items(10) A & C ******** -->
+	<!-- -->
+	<item item_name="10ball" title="BALL" hex="1000" price="500"/>
+	<item item_name="10pencil" title="PENCIL" hex="1001" price="200"/>
+	<item item_name="10wig" title="WIG" hex="1002" price="2000"/>
+	<item item_name="10sunglasses" title="SUNGLASSES" hex="1003" price="1600"/>
+	<item item_name="10rcheli" title="RC HELICOPTER" hex="1004" price="2400"/>
+	<item item_name="10guitar" title="GUITAR" hex="1006" price="8000"/>
+	<item item_name="10piano" title="PIANO" hex="1007" price="28000"/>
+	<item item_name="10bow" title="BOW" hex="1009" price="1000"/>
+	<item item_name="10skirt" title="SKIRT" hex="100A" price="2200"/>
+	<item item_name="10bldgblock" title="BUILDING BLOCK" hex="100B" price="1400"/>
+	<item item_name="10cap" title="CAP" hex="100C" price="1200"/>
+	<item item_name="10maracas" title="MARACAS" hex="100D" price="1600"/>
+	<item item_name="10jeans" title="JEANS" hex="100E" price="2800"/>
+	<item item_name="10soccer" title="SOCCER" hex="100F" price="2000"/>
+	<item item_name="10omelet" title="OMELET" hex="1015" price="600"/>
+	<item item_name="10sundae" title="SUNDAE" hex="1016" price="460"/>
+	<item item_name="10milk" title="MILK" hex="1017" price="300"/>
+	<item item_name="10cuckooclock" title="CUCKOO CLOCK" hex="1018" price="7000"/>
+	<item item_name="10bananas" title="BANANAS" hex="101A" price="720"/>
+	<item item_name="10cherry" title="CHERRY" hex="101B" price="250"/>
+	<item item_name="10hamburger" title="HAMBURGER" hex="101D" price="400"/>
+	<item item_name="10frenchfries" title="FRENCH FRIES" hex="101E" price="200"/>
+	<item item_name="10muffin" title="MUFFIN" hex="1020" price="320"/>
+	<item item_name="10bbq" title="BBQ" hex="1021" price="360"/>
+	<item item_name="10mirror" title="MIRROR" hex="1022" price="4300"/>
+	<!-- -->
+	<item item_name="10make-up" title="MAKE-UP" hex="1023" price="200"/>
+	<item item_name="10stereo" title="STEREO" hex="1024" price="9000"/>
+	<item item_name="10cupcake" title="CUPCAKE" hex="1025" price="580"/>
+	<item item_name="10juice" title="JUICE" hex="1026" price="220"/>
+	<item item_name="10drumstick" title="DRUMSTICK" hex="1027" price="800"/>
+	<item item_name="10icecream" title="ICE CREAM" hex="1028" price="320"/>
+	<item item_name="10sandwich" title="SANDWICH" hex="1029" price="500"/>
+	<item item_name="10cheesecake" title="CHEESECAKE" hex="102A" price="550"/>
+	<item item_name="10musicdisc" title="MUSIC DISC" hex="102B" price="2000"/>
+	<item item_name="10fish" title="FISH" hex="102C" price="740"/>
+	<item item_name="10shirt" title="SHIRT" hex="102D" price="2200"/>
+	<item item_name="10applepie" title="APPLE PIE" hex="102E" price="300"/>
+	<item item_name="10beef" title="BEEF" hex="102F" price="800"/>
+	<item item_name="10ticket1" title="TICKET 1" hex="1032" price="12000"/>
+	<item item_name="10pizza" title="PIZZA" hex="1037" price="580"/>
+	<item item_name="10corndog" title="CORN DOG" hex="1038" price="300"/>
+	<item item_name="10ticket2" title="TICKET 2" hex="1039" price="10000"/>
+	<item item_name="10donut" title="DONUT" hex="103B" price="680"/>
+	<item item_name="10ticket3" title="TICKET 3" hex="103D" price="20000"/>
+	<item item_name="10ticket4" title="TICKET 4" hex="103E" price="10000"/>
+	<item item_name="10ticket5" title="TICKET 5" hex="103F" price="15000"/>
+	<item item_name="10doll" title="DOLL" hex="1040" price="2200"/>
+	<item item_name="10umbrella" title="UMBRELLA" hex="1041" price="1800"/>
+	<item item_name="10rollerskate" title="ROLLERSKATE" hex="1043" price="3000"/>
+	<item item_name="10figure" title="ACTION FIGURE" hex="1044" price="2200"/>
+	<item item_name="10trumpet" title="TRUMPET" hex="1047" price="6400"/>
+	<item item_name="10drum" title="DRUM" hex="1048" price="3800"/>
+	<!-- -->
+	<item item_name="10music" title="MUSIC" hex="104A" price="2800"/>
+	<item item_name="10plant" title="PLANT" hex="104B" price="200"/>
+	<item item_name="10shovel" title="SHOVEL" hex="104C" price="200"/>
+	<item item_name="10ufo" title="UFO" hex="104D" price="50000"/>
+	<item item_name="10soda" title="SODA" hex="104F" price="400"/>
+	<item item_name="10tacos" title="TACOS" hex="1056" price="600"/>
+	<item item_name="10sausage" title="SAUSAGE" hex="1057" price="350"/>
+	<item item_name="10hotdog" title="HOT DOG" hex="1058" price="500"/>
+	<item item_name="10popcorn" title="POPCORN" hex="105A" price="220"/>
+	<item item_name="10pear" title="PEAR" hex="105B" price="700"/>
+	<item item_name="10pineapple" title="PINEAPPLE" hex="105C" price="1000"/>
+	<item item_name="10pasta" title="PASTA" hex="105D" price="800"/>
+	<item item_name="10corn" title="CORN" hex="105F" price="450"/>
+	<item item_name="10melon" title="MELON" hex="1060" price="2000"/>
+	<item item_name="10grapes" title="GRAPES" hex="1063" price="800"/>
+	<item item_name="10chocolate" title="CHOCOLATE" hex="1064" price="600"/>
+	<item item_name="10cookie" title="COOKIE" hex="1065" price="600"/>
+	<item item_name="10turkey" title="TURKEY" hex="1067" price="1800"/>
+	<item item_name="10noodles" title="NOODLES" hex="1068" price="700"/>
+	<item item_name="10lollipop" title="LOLLIPOP" hex="106B" price="0"/><!-- HOSPITAL -->
+	<item item_name="10candy" title="CANDY" hex="106C" price="0"/>
+	<item item_name="10crepesuzette" title="CREPE SUZETTE" hex="106D" price="0"/>
+	<item item_name="10friedchicken" title="FRIED CHICKEN" hex="106E" price="0"/>
+	<item item_name="10waffle" title="WAFFLE" hex="106F" price="0"/>
+	<item item_name="10chocobar" title="CHOCOLATE BAR" hex="1070" price="0"/><!-- BANK -->
+		
+	<!--********* Colection Items (10) *********-->
+	<!-- SCHOOL -->
+	<item item_name="10brochure" title="BROCHURE" hex="1081" price="0"/>
+	<item item_name="10graduationcap" title="GRADUATION CAP" hex="1085" price="0"/>
+	<item item_name="10graduationcape" title="GRADUATION GOWN" hex="1086" price="0"/>
+	<!-- THEATRE -->
+	<item item_name="10poster1" title="POSTER1" hex="1098" price="0"/>
+	<item item_name="10poster2" title="POSTER2" hex="1099" price="0"/>
+	<!-- TOY SHOP -->
+	<item item_name="10actionfigure" title="ACTION FIGURE" hex="109B" price="0"/>
+	<!-- MALL -->
+	<item item_name="10car" title="CAR" hex="1082" price="0"/>
+	<!-- MUSIC -->
+	<item item_name="10golddisk" title="GOLD DISK" hex="109C" price="0"/>
+	<!-- APPAREL/Clothing -->
+	<item item_name="10weddingdress" title="WEDDING DRESS" hex="109D" price="0"/>
+	<!-- PRESCHOOL -->
+	<item item_name="10picturebook" title="PICTURE BOOK" hex="1083" price="0"/>
+	<item item_name="10organ" title="ORGAN" hex="1084" price="0"/>
+	<!-- WORK BUILDING/Office -->
+	<item item_name="10photoid" title="PHOTO ID" hex="109A" price="0"/>
+	<!-- WORK BUILDING/Office RightDoorRoom -->
+	<item item_name="10laptoppc" title="LAP TOP PC" hex="109F" price="0"/>
+	<!-- STATION, MameCity shop/HARDWARE SHOP -->
+	<item item_name="10hammer" title="HAMMER" hex="1095" price="0"/>
+	<item item_name="10ladder" title="LADDER" hex="1096" price="0"/>
+	<item item_name="10drill" title="DRILL" hex="1097" price="0"/>
+	<!-- STATION, GuruguruTown shop/CONVENIENCE STORE -->
+	<item item_name="10smoothie" title="SMOOTHIE" hex="1093" price="0"/>
+	<item item_name="10jugofmilk" title="JUG OF MILK" hex="1094" price="0"/>
+	<!-- STATION, PatchiForest shop/GYM -->
+	<item item_name="10dumbells" title="DUMBBELLS" hex="1087" price="0"/>
+	<item item_name="10treadmill" title="TREADMILL" hex="1088" price="0"/>
+	<!-- POST OFFICE -->
+	<item item_name="10stamp" title="STAMP" hex="1091" price="0"/>
+	<item item_name="10box" title="BOX" hex="1092" price="0"/>
+	<!-- BANK GAME -->
+	<item item_name="10trophy" title="TROPHY" hex="109E" price="0"/>
+	
+	<!--********* Parent Items (21) *********-->
+	<item item_name="21chest" title="CHEST" hex="2119" price="0"/>
+	
+	<!--********* GrandParent Items (22) *********-->
+	<item item_name="22fishingpole" title="FISHING POLE" hex="221F" price="0"/>
+	
+	<!--********* Travel Items (30) *********-->
+	<item item_name="30mapleleaf" title="MAPLE LEAF" hex="3089" price="0"/>
+	<item item_name="30nyshirt" title="NYC SHIRT" hex="308A" price="0"/>
+	<item item_name="30sumo" title="SUMO" hex="308B" price="0"/>
+	<item item_name="30eiffeltower" title="EIFFEL TOWER" hex="308C" price="0"/>
+	<item item_name="30elephant" title="ELEPHANT" hex="308D" price="0"/>
+	
+	<!--********* King Items (41-43) *********-->
+	<item item_name="41scepter" title="SCEPTRE" hex="418E" price="0"/><!-- v4:dRank=1 -->
+	<item item_name="42sword" title="SWORD" hex="428F" price="0"/><!-- v4:dRank=3 -->
+	<item item_name="43shield" title="SHIELD" hex="4390" price="0"/><!-- v4:dRank=7 -->
+
+</dataItems>
+
+<!--//***********************************************************************************-->
+
+<dataCharacters>
+
+<v40>
+	<character char_name="tsubutchi_m" hex="01" />
+	<character char_name="tsubutchi_f" hex="02" />
+	<character char_name="mizutamatchi" hex="03" />
+	<character char_name="mohitamatchi" hex="04" />
+	<character char_name="youngandrotchi" hex="05" />
+	<character char_name="hinotamatchi" hex="06" />
+	<character char_name="youngmimitchi" hex="07" />
+	<character char_name="gourmetchi" hex="08" />
+	<character char_name="mametchi" hex="09" />
+	<character char_name="kuchipatchi" hex="0A" />
+	<character char_name="tarakotchi" hex="0B" />
+	<character char_name="hanatchi" hex="0C" />
+	<character char_name="masktchi" hex="0D" />
+	<character char_name="mimitchi" hex="0E" />
+	<character char_name="zukyutchi" hex="0F" />
+	<character char_name="androtchi" hex="11" />
+	<character char_name="gozarutchi" hex="12" />
+	<character char_name="oyajitchi" hex="13" />
+	<character char_name="ojitchi" hex="14" />
+	<character char_name="otokitchi" hex="15" />
+	<character char_name="harutchi" hex="28" />
+	<character char_name="puchitchi" hex="29" />
+	<character char_name="obotchi" hex="2A" />
+	<character char_name="youngmametchi" hex="2B" />
+	<character char_name="ringotchi" hex="27" />
+	<character char_name="nikatchi" hex="2C" />
+	<character char_name="youngmemetchi" hex="25" />
+	<character char_name="youngdorotchi" hex="2D" />
+	<character char_name="violetchi" hex="20" />
+	<character char_name="pyonkotchi" hex="2E" />
+	<character char_name="memetchi" hex="2F" />
+	<character char_name="maidtchi" hex="30" />
+	<character char_name="marotchi" hex="31" />
+	<character char_name="ponytchi" hex="32" />
+	<character char_name="pukatchi" hex="33" />
+	<character char_name="sebiretchi" hex="22" />
+	<character char_name="yattatchi" hex="34" />
+	<character char_name="tosakatchi" hex="23" />
+	<character char_name="togetchi" hex="26" />
+	<character char_name="simasimatchi" hex="24" />
+	<character char_name="debatchi" hex="35" />
+	<character char_name="pyontitchi" hex="21" />
+	<character char_name="minotchi" hex="3D" />
+	<character char_name="tensaitchi" hex="36" />
+	<character char_name="nonbiritchi" hex="37" />
+	<character char_name="makiko" hex="38" />
+	<character char_name="youngkuchipatchi" hex="3E" />
+	<character char_name="hawainotchi" hex="39" />
+	<character char_name="hawaikotchi" hex="3A" />
+	<character char_name="ojyotchi" hex="3B" />
+	<character char_name="oniontchi" hex="3C" />
+	<character char_name="ichigotchi" hex="3F" />
+</v40>
+
+<v45>
+	<character char_name="tsubutchi_m" hex="01" />
+	<character char_name="tsubutchi_f" hex="02" />
+	<character char_name="kuchitamatchi" hex="03" />
+	<character char_name="kuribotchi" hex="04" />
+	<character char_name="crackertchi" hex="05" />
+	<character char_name="kujakutchi" hex="06" />
+	<character char_name="zouritchi" hex="07" />
+	<character char_name="daiyatchi" hex="08" />
+	<character char_name="mametchi" hex="09" />
+	<character char_name="kuchipatchi" hex="0A" />
+	<character char_name="tougyutchi" hex="0B" />
+	<character char_name="uramemetchi" hex="0C" />
+	<character char_name="violetchi" hex="0D" />
+	<character char_name="mimitchi" hex="0E" />
+	<character char_name="matsuritchi" hex="0F" />
+	<character char_name="samuraitchi" hex="11" />
+	<character char_name="gozarutchi" hex="12" />
+	<character char_name="oyajitchi" hex="13" />
+	<character char_name="ojitchi" hex="14" />
+	<character char_name="otokitchi" hex="15" />
+	<character char_name="tamatchi" hex="28" />
+	<character char_name="hitodetchi" hex="29" />
+	<character char_name="hashitamatchi" hex="2A" />
+	<character char_name="urayoungmametchi" hex="2B" />
+	<character char_name="urayoungmarotchi" hex="27" />
+	<character char_name="yakantchi" hex="2C" />
+	<character char_name="urayoungmemetchi" hex="25" />
+	<character char_name="urayoungyattatchi" hex="2D" />
+	<character char_name="uravioletchi" hex="20" />
+	<character char_name="horoyotchi" hex="2E" />
+	<character char_name="memetchi" hex="2F" />
+	<character char_name="tsukkomitchi" hex="30" />
+	<character char_name="urazukyutchi" hex="31" />
+	<character char_name="purimatchi" hex="32" />
+	<character char_name="urayattatchi" hex="33" />
+	<character char_name="uradebatchi" hex="22" />
+	<character char_name="shitekitchi" hex="34" />
+	<character char_name="celebtchi" hex="23" />
+	<character char_name="yasaguretchi" hex="26" />
+	<character char_name="uratogetchi" hex="24" />
+	<character char_name="urakuchipatchi" hex="35" />
+	<character char_name="uramametchi" hex="21" />
+	<character char_name="tenpatchi" hex="3D" />
+	<character char_name="hyottokotchi" hex="36" />
+	<character char_name="mukimukitchi" hex="37" />
+	<character char_name="hanagatatchi" hex="38" />
+	<character char_name="kometchi" hex="3E" />
+	<character char_name="hikotchi" hex="39" />
+	<character char_name="ufotchi" hex="3A" />
+	<character char_name="ichigotchi" hex="3B" />
+	<character char_name="boxertchi" hex="3C" />
+	<character char_name="urayoungvioletchi" hex="3F" />
+</v45>
+
+</dataCharacters>
+
+</tamagotchi_xml>

@@ -1,0 +1,64 @@
+﻿	<!-- 2007/2/26- ABE Tatsuya -->
+	<!-- 2007/2/12- NAGAI Yuji -->
+
+<?xml version="1.0"?>
+<shell_text>
+
+	<!-- Sound ON or OFF, interface -->
+	<text shell_name="xml_sound" quote="SOUND" />
+	<text shell_name="xml_on" quote="ON" />
+	<text shell_name="xml_off" quote="OFF" />
+	
+	<text shell_name="xml_enter_tama" quote="Please enter your V4 Tamagotchi toy" />
+	<text shell_name="xml_username" quote="USER NAME" />
+	<text shell_name="xml_uname_guide" quote="Input the same USER NAME as your V4 Tamagotchi toy" />
+	<text shell_name="xml_loginpassword" quote="LOGIN PASSWORD" />
+	<text shell_name="xml_loginpwd_guide" quote="Password is a combination of both digits 0-9 and the letters A-F (see your V4 toy for your LOGIN password)" />
+	<text shell_name="xml_logoutpassword" quote="LOGOUT PASSWORD" />
+	<text shell_name="xml_login" quote="LOGIN" />
+	<text shell_name="xml_logout" quote="LOGOUT" />
+	<text shell_name="xml_enter" quote="ENTER" />
+	<text shell_name="xml_retry" quote="RETRY" />
+	<text shell_name="xml_please" quote="PLEASE WAIT" />
+	<text shell_name="xml_sorry_pop" quote="SORRY"/>
+	<text shell_name="xml_sorry" quote="SORRY THE PASSWORD IS INCORRECT"/>
+	<text shell_name="xml_tryagain" quote="TRY AGAIN" />
+	<text shell_name="xml_close" quote="CLOSE"/>
+	<text shell_name="xml_close_lc" quote="close"/>
+	<text shell_name="xml_ok" quote="OK" />
+	<text shell_name="xml_cancel" quote="CANCEL" />
+	<text shell_name="xml_back" quote="BACK" />
+	<text shell_name="xml_caution" quote="CAUTION" />
+	<text shell_name="xml_getpass" quote="GET PASSWORD" />
+	<text shell_name="xml_getpassport" quote="GET PASSPORT" />
+	<text shell_name="xml_getsouvenir" quote="GET SOUVENIR" />
+	<text shell_name="xml_getitem" quote="GET ITEM" />
+	<text shell_name="xml_getpoint" quote="GET GOTCHI POINTS" />
+	<text shell_name="xml_points" quote="pts" />
+	<text shell_name="xml_error" quote="ERROR, PLEASE TRY AGAIN" />
+	<text shell_name="xml_login_pwd_error" quote="LOGIN PASSWORD ERROR, PLEASE TRY AGAIN" />
+	<text shell_name="xml_login_connect_error" quote="ERROR, DISCONNECT" />
+	<text shell_name="xml_passwordvoiderror" quote="Please Enter Your LOGIN Password" />
+	<text shell_name="xml_reallylogout" quote="Do you really want to LOGOUT?" />
+	<text shell_name="xml_logoutpasswdintotama" quote="Please enter this LOGOUT PASSWORD in your V4 Tamagotchi toy" />
+	<text shell_name="xml_entercautionlogoutpasswd" quote="Did you enter your LOGOUT password correctly?" />
+	<text shell_name="xml_itempassword" quote="ITEM PASSWORD" />
+	<text shell_name="xml_finishcaution" quote="Do you really want to EXIT?" />
+	<text shell_name="xml_yes" quote="YES" />
+	<text shell_name="xml_no" quote="NO" />
+	<text shell_name="xml_pi_points" quote="GOTCHI POINTS" />
+	<text shell_name="xml_pi_item" quote="ITEM" />
+	<text shell_name="xml_help" quote="HELP" />
+	<text shell_name="xml_needhelp" quote="NEED HELP?" />
+	<text shell_name="xml_info" quote="INFO" />
+	
+	<!-- GAME GenericButtonName -->
+	<text shell_name="xml_play" quote="PLAY" />
+	<text shell_name="xml_play_again" quote="PLAY AGAIN" />
+	<text shell_name="xml_you_won" quote="YOU'VE WON" />
+	<text shell_name="xml_try_again" quote="TRY AGAIN" />
+	
+	<text shell_name="welcome_message" quote="Welcome to Tamagotchi Town! We hope you enjoy hanging out at the local hotspots and getting to know your favorite Tamagotchis. Explore the different Gotchi-regions, play games and win Gotchi-prizes!" />
+	<text shell_name="comingsoon" quote="COMING SOON!" />
+
+</shell_text>

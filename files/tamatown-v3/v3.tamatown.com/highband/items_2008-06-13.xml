@@ -1,0 +1,417 @@
+<?xml version="1.0"?>
+<tamagotchi_xml>
+
+<dataItems>
+    <item item_name="ring" title="RING" hex="8E" price="na"/>
+    <item item_name="cape" title="CAPE" hex="8F" price="na"/>
+    <item item_name="crown" title="CROWN" hex="90" price="na"/>
+    
+    <item item_name="skateboard" title="SKATEBOARD" hex="91" price="na"/>
+    <item item_name="baseballcap" title="BASEBALL CAP" hex="92" price="na"/>
+    <item item_name="balloon" title="BALLOON" hex="92" price="na"/>
+    <item item_name="teddy" title="TEDDY BEAR" hex="94" price="na"/> 
+    <item item_name="lollipop" title="LOLLIPOP" hex="6B" price="na"/>
+    <item item_name="candy" title="CANDY" hex="6C" price="na"/>
+    <item item_name="crepe" title="CREPE SUZETTE" hex="6D" price="na"/>
+    <item item_name="friedchicken" title="FRIED CHICKEN" hex="6E" price="na"/>
+    <item item_name="waffle" title="WAFFLE" hex="6F" price="na"/>
+    <item item_name="chocolatebar" title="CHOCOLATE BAR" hex="70" price="na"/>
+    <item item_name="trophy" title="TROPHY" hex="9E" price="na"/>
+    
+    <item item_name="goldentama" title="GOLDEN TAMAGOTCHI" hex="95" price="na"/>
+    <item item_name="bandai" title="BANDAI" hex="9B" price="na"/>
+    <item item_name="ball" title="BALL" hex="00" price="200"/>
+    <item item_name="pencil" title="PENCIL" hex="01" price="110"/>
+    <item item_name="rccar" title="RC CAR" hex="04" price="1000"/>
+    <item item_name="rctoy" title="RC TOY" hex="07" price="1500"/>
+    <item item_name="ninjastar" title="DARTS" hex="0A" price="100"/>
+    <item item_name="blocks" title="BLOCKS" hex="0B" price="800"/>
+    <item item_name="doll" title="LION/DOLL" hex="40" price="1400"/>
+    <item item_name="rollerskates" title="ROLLERSKATES" hex="43" price="1800"/>
+    <item item_name="robot" title="ACTION FIGURE" hex="44" price="1400"/>
+    
+    <item item_name="rareshoes" title="RARE SHOES" hex="97" price="na"/>
+    <item item_name="suitcase" title="SUITCASE" hex="9D" price="na"/>
+    <item item_name="sunglasses" title="SUNGLASSES" hex="03" price="800"/>
+    <item item_name="ribbon" title="BOW" hex="09" price="500"/>
+    <item item_name="cap" title="CAP" hex="0C" price="700"/>
+    <item item_name="tie" title="BOW TIE" hex="0D" price="700"/>
+    <item item_name="wing" title="WINGS" hex="0E" price="1000"/>
+    <item item_name="cosmetics" title="MAKE-UP" hex="23" price="80"/>
+    <item item_name="umbrella" title="UMBRELLA" hex="41" price="500"/>
+    <item item_name="tshirt" title="SHIRT" hex="2D" price="1000"/>
+    <item item_name="sportshoes" title="SHOES" hex="31" price="1900"/>
+    
+    <item item_name="rarecd" title="RARE CD" hex="96" price="na"/>
+    <item item_name="mic" title="MICROPHONE" hex="9C" price="na"/>
+    <item item_name="boombox" title="BOOM BOX" hex="24" price="1400"/>
+    <item item_name="drum" title="DRUM" hex="48" price="1600"/>
+    <item item_name="music" title="MUSIC" hex="4A" price="1500"/>
+    <item item_name="cd" title="MUSIC DISC" hex="2B" price="500"/>
+    <item item_name="trumpet" title="TRUMPET" hex="47" price="1800"/>
+    
+    <item item_name="cellphone" title="CELLPHONE" hex="87" price="na"/>
+    
+    <item item_name="bicycle" title="BICYCLE" hex="88" price="na"/>
+    <item item_name="plant" title="PLANT" hex="4B" price="na"/>
+    <item item_name="fishingpole" title="FISHING POLE" hex="1F" price="na"/>
+    <item item_name="famouspicture" title="FAMOUS PICTURE" hex="9F" price="na"/>
+    
+    <item item_name="skis" title="SKIS" hex="89" price="na"/>
+    <item item_name="palmtree" title="PALM TREE" hex="8A" price="na"/>
+    <item item_name="surfboard" title="SURF BOARD" hex="8B" price="na"/>
+    <item item_name="pandabear" title="PANDA BEAR" hex="8C" price="na"/>
+    <item item_name="maracas" title="MARACAS" hex="8D" price="na"/>
+    
+    <item item_name="pizza" title="PIZZA" hex="37" price="140"/>
+    <item item_name="soda" title="SODA" hex="4F" price="120"/>
+    <item item_name="corndog" title="CORN DOG" hex="38" price="100"/>
+    <item item_name="drumstick" title="DRUMSTICK" hex="27" price="200"/>
+    <item item_name="sausage" title="SAUSAGE" hex="57" price="110"/>
+    <item item_name="tacos" title="TACOS" hex="56" price="150"/>
+    <item item_name="juice" title="JUICE" hex="26" price="80"/>
+    <item item_name="burger" title="BURGER" hex="1D" price="180"/>
+    
+    <item item_name="sandwich" title="SANDWICH" hex="29" price="160"/>
+    <item item_name="fries" title="FRIES" hex="1E" price="80"/>
+    <item item_name="popcorn" title="POPCORN" hex="5A" price="90"/>
+    
+</dataItems>
+
+<!--//***********************************************************************************-->
+
+<dataCharacters>
+	<character char_name="mametchi" hex="9" />
+	<character char_name="kuchipatchi" hex="A" />
+	<character char_name="tarakotchi" hex="B" />
+	<character char_name="hanatchi" hex="C" />
+	<character char_name="masktchi" hex="D" />
+	<character char_name="mimitchi" hex="E" />
+	<character char_name="hidatchi" hex="F" />
+	<character char_name="androtchi" hex="11" />
+	<character char_name="gozarutchi" hex="12" />
+	<character char_name="oyajitchi" hex="13" />
+	<character char_name="ojitchi" hex="14" />
+	<character char_name="otokitchi" hex="15" />
+	<character char_name="leaftchi" hex="20" />
+	<character char_name="pyonkotchi" hex="2E" />
+	<character char_name="memetchi" hex="2F" />
+	<character char_name="billotchi" hex="30" />
+	<character char_name="paparatchi" hex="31" />
+	<character char_name="mimiyoritchi" hex="32" />
+	<character char_name="hoshizoutchi" hex="33" />
+	<character char_name="tsunotchi" hex="22" />
+	<character char_name="megatchi" hex="34" />
+	<character char_name="kurokotchi" hex="23" />
+	<character char_name="chomametchi" hex="26" />
+	<character char_name="decotchi" hex="24" />
+	<character char_name="debatchi" hex="35" />
+	<character char_name="bunbuntchi" hex="21" />
+	<character char_name="pipotchi" hex="3D" />
+	<character char_name="dorotchi" hex="36" />
+	<character char_name="bill" hex="37" />
+	<character char_name="wooltchi" hex="38" />
+	<character char_name="teketchi" hex="3E" />
+	<character char_name="warusotchi" hex="39" />
+	<character char_name="sekitoritchi" hex="3A" />
+	<character char_name="nyatchi" hex="3B" />
+	<character char_name="hohotchi" hex="3C" />
+</dataCharacters>
+
+<!--//***********************************************************************************-->
+
+<dataLocations>
+    <location place="KING"/>
+    <location place="MALL"/>
+    <location place="ARCADE"/>
+    <location place="SCHOOL"/>
+    <location place="PARENTS"/>
+    <location place="GRANDPARENT"/>
+    <location place="FOOD COURT"/>
+    <location place="TRAVEL"/>
+    <location place="TOWNHALL"/>
+    <location place="THEATRE"/>
+    <location place="COMING SOON"/>
+</dataLocations>
+
+<!--//***********************************************************************************-->
+
+<shell_swf>
+    <text shell_name="xml_sound" quote="SOUND"/>
+    <text shell_name="xml_on" quote="ON"/>
+    <text shell_name="xml_off" quote="OFF"/>
+
+    <text shell_name="xml_enter_tama" quote="Please enter your Tamagotchi toy"/>
+    <text shell_name="xml_username" quote="USERNAME"/>
+    <text shell_name="xml_password" quote="PASSWORD"/>
+    <text shell_name="xml_enter" quote="ENTER"/>
+    <text shell_name="xml_retry" quote="RETRY"/>
+    <text shell_name="xml_please" quote="PLEASE WAIT"/>
+    <text shell_name="xml_sorry" quote="SORRY THE PASSWORD IS INCORRECT"/>
+    <text shell_name="xml_tryagain" quote="TRY AGAIN"/>
+    <text shell_name="xml_close" quote="CLOSE"/>
+    <text shell_name="xml_back" quote="BACK"/>
+    <text shell_name="xml_getpass" quote="GET PASSWORD"/>
+    <text shell_name="xml_points" quote="pts"/>
+    <text shell_name="xml_error" quote="ERROR, PLEASE TRY AGAIN"/>
+    <text shell_name="needhelp_txt" quote="NEED HELP?"/>
+    
+     <text shell_name="mall_info" quote="INFO"/>
+    
+    <text shell_name="welcome_message" quote="Welcome to Tamagotchi Town! We hope you enjoy hanging out at the local hotspots and getting to know your favorite Tamagotchis. Explore the different Gotchi-regions, play games and win Gotchi-prizes!"/>
+    <text shell_name="comingsoon" quote="COMING SOON!"/>
+</shell_swf>
+
+<!--//***********************************************************************************-->
+
+<suitcaseGame>
+    <instructions>Are you taking a trip soon? You should visit the travel agency then! Do you have a suitcase? If not, let's see how good you are at packing and maybe you'll win this one! To play, read the question, then drag and drop the correct item into the suitcase. Happy packing!</instructions>
+    <start>Start</start>
+    <questions>
+        <question num="finish">ALL PACKED UP!</question>
+        <question num="1">pack something that makes noise</question>
+        <question num="2">pack something that rolls</question>
+        <question num="3">pack something for your head</question>
+        <question num="4">pack clothing</question>
+        <question num="5">pack for rainy weather</question>
+        <question num="6">pack something you can run in</question>
+        <question num="7">pack something you can hug real tight</question>
+    </questions>
+    <prize>All Packed Up! Here's your Suitcase prize!</prize>
+</suitcaseGame>
+
+<!--//***********************************************************************************-->
+
+<raceGame>
+    <rulestxt>RULES</rulestxt>
+    <instructions>Vroom! Vroom! Be the fastest Tamagotchi on the Gotchi raceway! Wait for the green light; then, press the left and right arrows on your keyboard repeatedly...the faster you press, the faster your car will go!</instructions>
+    <start>start the race</start>
+    <ready>ready</ready>
+    <set>set</set>
+    <go>go</go>
+    <win>Here's your Gotchi-prize!</win>
+    <lose>Better Luck Next Time</lose>
+    <play>PLAY AGAIN</play>
+</raceGame>
+
+<!--//***********************************************************************************-->
+
+<tamasaysGame>
+    <title>TAMA SAYS!</title>
+    <instructions>Tamagotchis love to dance, especially Mametchi! Help Mametchi learn some new Tama dance moves. 
+
+1. When the game starts, the dance move buttons will start lighting up. Pay close attention, and remember which buttons light up. Remember the right order too!
+
+2. Now it's your turn! Press the buttons in the right order to make Mametchi dance.
+
+If you've got the Gotchi-moves, you'll win the Gotchi-shoes!
+</instructions>
+    <get_ready>Get Ready!</get_ready>
+    <watch_me>WATCH ME!</watch_me>
+    <start>START</start>
+    <spin>Tama-Spin!</spin>
+    <jump>Tama-Jump!</jump>
+    <march>Tama-March!</march>
+    <wavearms>Tama-Wave!</wavearms>
+    <turn>Now Your Turn!</turn>
+    <right_on>RIGHT ON!</right_on>
+    <you_got_it>YOU GOT IT!</you_got_it>
+    <awesome>YOU ARE AWESOME!</awesome>
+    <play_again>PLAY AGAIN</play_again>
+    <finish_moves>You Finished All The Moves!</finish_moves>
+    <win>You're an awesome Gotchi-dancer! Here's your Gotchi-prize!</win>
+    <lose>SORRY</lose>
+    <practice>keep practicing...</practice>
+</tamasaysGame>
+
+<!--//***********************************************************************************-->
+
+<createasongGame>
+    <title>Create a Gotchi-Song</title>
+    <start>START</start>
+    <instructions>Here's your chance to be a star! Click on the guitar, drum, or trumpets to make them play or turn off, and create your own Gotchi-mix. You can choose from two different Tama Tunes to mix by choosing track 1 or track 2 on the DJ turntables.</instructions>
+    <lose>Keep playing, you'll have a hit soon!</lose>
+    <win>Wow, that was a cool mix! I bet you could use a mic like this!</win>
+    <endMix>END MIX</endMix>
+</createasongGame>
+
+<!--//***********************************************************************************-->
+
+<namethattuneGame>
+    <title>What's that Tama-Tune?</title>
+    <instructions>Do you have a good ear for music? Let's play some songs, and if you can guess correctly, you can win a CD for your Tamagotchi to listen to its' heart's content!</instructions>
+    <song1>Camptown Races</song1>
+    <song2>Hail, Hail, The Gang's All Here</song2>
+    <song3>She'll be coming around the mountain</song3>
+    <song4>Take me out to the ballpark</song4>
+    <play>Play</play>
+    <replay>replay</replay>
+    <win>You're good, you know your Tama-Tunes! Here's a CD for your Tamagotchi to listen to!</win>
+    <lose>Sorry, you didn't make enough correct guesses, let's try listening again.</lose>
+    <correct>Correct!</correct>
+    <try_again>try again</try_again>
+    <close>close</close>
+</namethattuneGame>
+
+<!--//***********************************************************************************-->
+
+<clawGame>
+    <title>CLAW GAME</title>
+    <start>START!</start>
+    <instructions>Here's a chance to win a new Gotchi-prize for your Tamgotchi! The claw will move around and around. When you think the claw is right on top of a Gotchi-Points bag, press the stop button. Good luck!</instructions>
+    <sorry>SORRY</sorry>
+    <better_luck>better luck next time...</better_luck>
+    <play_again>PLAY AGAIN</play_again>
+</clawGame>
+
+<!--//***********************************************************************************-->
+
+<ringtossGame>
+    <title>RING TOSS!</title>
+    <click_toss>CLICK TO TOSS</click_toss>
+    <start>START!</start>
+    <instructions>Step right up! Toss a ring onto a moving Gotchi-prize to win a special treat for your Tamagotchi</instructions>
+    <sorry>SORRY</sorry>
+    <better_luck>better luck next time...</better_luck>
+    <try_again>TRY AGAIN</try_again>
+    <play_again>PLAY AGAIN</play_again>
+</ringtossGame>
+
+<!--//***********************************************************************************-->
+
+<japanraceGame>
+    <win>You won (5) points!</win>
+</japanraceGame>
+
+<!--//***********************************************************************************-->
+
+<parentsHouse>
+    <firstVisit_A>Ah, how good to see you my child! How have you been?</firstVisit_A>
+	<firstVisit_B>You know, you should call me more often. Maybe this will help... </firstVisit_B>
+    <secondVisit_A>Hello again, always good to see you!</secondVisit_A>
+	<secondVisit_B>I was cleaning up some Tama-trash in your old room, and guess what I found...</secondVisit_B>
+    <thirdVisit_A>You must love me very much to visit me again!</thirdVisit_A>
+	<thirdVisit_B>Well, to show my appreciation, I want to give you this Gotchi-gift...</thirdVisit_B>
+    <fourthVisit_A>Hello darling! You've been visiting quite often.</fourthVisit_A>
+	<fourthVisit_B>I'm sorry, I don't have any more Tama-treats to give you. You should visit your grandparents' house.</fourthVisit_B>
+</parentsHouse>
+
+<!--//***********************************************************************************-->
+
+<grandparentsHouse>
+    <firstVisit_A>Oh, it's been too many Tama-winks since I've seen you! Let my tired old eyes take a look at you...</firstVisit_A>
+	<firstVisit_B>you seem to have grown up so much! Just for thinking of me, I would like to give you a Tama-treat...</firstVisit_B>
+    <secondVisit_A>Another visit? I feel so loved.</secondVisit_A>
+	<secondVisit_B>You know, I think I may have something here for you...</secondVisit_B>
+    <thirdVisit_A>Hello again! Did you enjoy the other Tama-treat I gave you?</thirdVisit_A>
+	<thirdVisit_B> Just the other day I was thinking of you, and I picked this up just for you...</thirdVisit_B>
+    <fourthVisit_A>Wow, you've been visiting me quite often. Thanks, but don't worry about me.</fourthVisit_A>
+	<fourthVisit_B>Maybe you should visit your parents instead.</fourthVisit_B>
+</grandparentsHouse>
+
+<!--//***********************************************************************************-->
+
+<kingsCastle>
+    <firstVisit_A>Thank you for your donation!</firstVisit_A>
+	<firstVisit_B>Here is a Gotchi-gift for your royal generosity.</firstVisit_B>
+	<secondVisit_A>Your kindness is immeasurable and the citizens of Tamagotchi Town will always remember your charity.</secondVisit_A>
+	<secondVisit_B>Please accept this Gotchi-gift as my deep appreciation</secondVisit_B>
+	<thirdVisit_A>You have truly demonstrated your Tama loyalty.  By the authority vested in me by the Planet of Tamagotchi and Tamagotchi Town,</thirdVisit_A>
+	<thirdVisit_B>I bestow upon you the most revered of all Gotchi-gifts and name you an honorary citizen.</thirdVisit_B>
+	<fourthVisit_A>Thank you loyal subject.</fourthVisit_A>
+	<fourthVisit_B>I have no gift to give except my thanks!</fourthVisit_B>
+</kingsCastle>
+
+<!--//***********************************************************************************-->
+
+<travelAgency>
+    <welcome_1>Hi, welcome to the Tama-Travel Agency. Where would you like to travel?</welcome_1>
+    <welcome_2>We currently have fun-filled packages to China, Switzerland, Hawaii, Chile, and Australia.</welcome_2>
+    <welcome_3>Look through our Gotchi-catalogs for more information!</welcome_3>
+    <login>If you've already visited a location, click here for your souvenir!</login>
+    <china>CHINA</china>
+    <switzerland>SWITZERLAND</switzerland>
+    <hawaii>HAWAII</hawaii>
+    <australia>AUSTRALIA</australia>
+    <chile>CHILE</chile>
+    <get_souvenir>GET SOUVENIR</get_souvenir>
+    <help>I'd like to go here</help>
+    <close>close</close>
+</travelAgency>
+
+<!--//***********************************************************************************-->
+
+<movieTheatre>
+    <tickettalk_1>Hello!  Welcome to the Tama Tower Theatre. What movie would you like to see?</tickettalk_1>
+    <tickettalk_2>We currently have several films to choose from, including a new action film starring the highly popular Mametchi!</tickettalk_2>
+    <tickettalk_3>Good choice, that's a great movie!  Here's your Tama-ticket.</tickettalk_3>
+    <tickettalk_4>Enjoy the show! And, don't forget to buy some Gotchi snacks from the concession stand!</tickettalk_4>
+</movieTheatre>
+
+<!--//***********************************************************************************-->
+
+<helpText>
+    <mallHelp>You can purchase items that are on sale in the mall, and store them in your V3 toy! 
+
+1. First, pick an item you'd like to buy. If you click on the item, you will receive a password.
+
+2. Now go to your Tamagotchi toy, and keep pressing the (A) button until you get to the Games/Activity icon, then press the (B) button to select it. Then, press the (B) button to select "Password," and press the (B) button again to confirm.
+
+3. Now you can enter the 10-digit password by using the (A) and (B) buttons. Once you're done entering the password, press the (B) button to confirm that you want to really buy this item. 
+
+4. After that, you can go back and view your Gotchi-prizes in the "Item" list on your Tamagotchi. 
+
+Use your Gotchi-points to buy more items!
+</mallHelp>
+    <travelHelp>Before you can visit your favorite destination, you'll need to purchase a ticket from the Shopkeeper in your Tamagotchi toy. On occasion, he will offer Tama-tickets for sale. Here's how to buy a ticket when they become available:
+
+1. On your toy, go to the Games/Activity icon, and press the (B) button to select it.
+
+2. Then, use the (B) button to select "Shop" and again to buy a plane ticket. You'll then see your Tamagotchi take a plane trip!
+
+3. After your Tamagotchi comes back from the trip, it will give you a password.
+
+4. Now come back here to the Tama-Travel Agency. If you enter the password you got from the Tamagotchi toy, you will get a neat souvenir from the trip!
+</travelHelp>
+    
+    <passwordHelp>Passwords are used to store Gotchi-Prizes in your V3 toy! Here's how to use a password:
+
+1. On your Tamagotchi toy, keep pressing the (A) button until you get to the Games/Activity icon, then press the (B) button to select it. Then, press the (B) button to select "Password," and press the (B) button again to confirm. 
+
+2. Now you can enter the 10-digit password you got from the TamaTown web site by using the (A) and (B) buttons. 
+
+3. After that, you can go back and view your Gotchi-prizes in the "Souvenir" list on your Tamagotchi.
+
+As you explore Tamagotchi Town, you can collect more passwords for more Gotchi-prizes!
+</passwordHelp>
+
+    <souvenirHelp>Before you can get a souvenir from your Tama-trip, you need to take a trip on your Tamagotchi toy to get a password. Once you complete your trip, your Tamagotchi toy will give you a password. Come back to the Tama-Travel Agency, and enter that password here to get a neat souvenir!
+    </souvenirHelp>
+
+    
+    <donationHelp>To meet the King, you need to get a password from your Tamagotchi toy. Passwords for meeting the King are given only to the most charitable of all his subjects - donate to the King's charity, and he will let you enter his castle. Here's how to make a donation and get a password:
+
+1. On your toy, go to the Friend list icon, and press the (B) button to select it.
+
+2. Then, use the (B) button to select "Points," then press the (B) button again to make sure you want to make a donation.
+
+3. Select how many points you want to donate, and press the (B) button. After donating a minimum of 5000 points, you should receive a password.
+
+4. Now take the password you got from the Tamagotchi toy, and enter it here!
+</donationHelp>
+    
+    <ancestorHelp>Before you can visit your parents / grandparent, you need to get a password from your Tamagotchi toy. Here's how:
+
+1. On your toy, go to the Friend list icon, and press the (B) button to select it.
+
+2. Then, use the (B) button to select "Family" and press the (B) button again to select "History."
+
+3. Select your grandparent, and press the (B) button. This should give you a password.
+
+4. Now take the password you got from the Tamagotchi toy, and enter it here!
+</ancestorHelp>
+
+    <foodcourtWelcome>Welcome to the Tamagotchi Town Food Court! Feel free to take a look at all the food and beverages we currently offer! We've got pizza, ice cream, soda, hamburgers, tacos, and more! Just click on a Gotchi item to make your Gotchi-purchase!</foodcourtWelcome>
+</helpText>
+
+</tamagotchi_xml>

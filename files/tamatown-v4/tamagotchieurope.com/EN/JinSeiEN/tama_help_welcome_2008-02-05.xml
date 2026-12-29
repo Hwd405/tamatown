@@ -1,0 +1,176 @@
+﻿	<?xml version="1.0" encoding="UTF-8" ?>
+	<!-- tama_help_welcome.xml -->
+
+	<!-- 2007/5/26 安倍達也 確認 -->
+	<!-- 2007/5/19 Koshiya town_banner5月-7月情報追加 -->
+	<!-- 2007/5/13 NAGAI Yuji town_banner月優先仕様の用意・確認 -->
+	<!-- 2007/4/22 NAGAI Yuji town_bannerを追加 -->
+	<!-- 2007/3/13,14 NAGAI Yuji xml構文仕様に準拠, LF保存. -->
+	<!-- 2007/2/7-21 NAGAI Yuji -->
+
+<root>
+
+<welcome_text>
+
+<!--//***********************************************************************************-->
+
+<town_banner>
+	<default>Welcome to Tamagotchi Town.</default>
+	<200705>Visit the Toy Shop for a new activity!</200705>
+	<200706>See the Clothing Shop for sales on the 10, 20,30th!</200706>
+	<200707>New Tama-characters have arrived in Tama Town!</200707>
+	<200710>Visit the Hospital and Preschool to play new games!</200710>
+	<200711>Depart to three other towns from Tama Station!</200711>
+
+</town_banner>
+
+<!--//***********************************************************************************-->
+
+<parentsHouse>
+	<firstVisit_A>Ah, my beautiful child! I’ve missed you.  How have you been?</firstVisit_A>
+	<firstVisit_B> Please take this gift . . . I hope you enjoy it. </firstVisit_B>
+	<secondVisit_A>reserve</secondVisit_A>
+	<secondVisit_B>reserve</secondVisit_B>
+	<thirdVisit_A>reserve</thirdVisit_A>
+	<thirdVisit_B>reserve</thirdVisit_B>
+	<fourthVisit_A>Hello darling! You've been visiting quite often.</fourthVisit_A>
+	<fourthVisit_B>I'm sorry, I don't have any more Tama-treats to give you. You should visit your grandparents' house.</fourthVisit_B>
+</parentsHouse>
+
+<!--//***********************************************************************************-->
+
+<grandparentsHouse>
+	<firstVisit_A>Oh, it's been too long since I’ve seen you.  Are you enjoying your time on Earth?</firstVisit_A>
+	<firstVisit_B>Wow! You’ve grown so much.  Just for stopping by, I would like to give you a special Tama-treat . . . </firstVisit_B>
+	<secondVisit_A>reserve</secondVisit_A>
+	<secondVisit_B>reserve</secondVisit_B>
+	<thirdVisit_A>reserve</thirdVisit_A>
+	<thirdVisit_B>reserve</thirdVisit_B>
+	<fourthVisit_A>Wow, you've been visiting me quite often. But, you shouldn’t worry, dear..</fourthVisit_A>
+	<fourthVisit_B>Maybe you should visit your parents instead.</fourthVisit_B>
+</grandparentsHouse>
+
+<!--//***********************************************************************************-->
+
+<kingsCastle>
+	<firstVisit_A>Thank you; your donation will help to make Tamagotchi Town a peaceful and happy home for its residents.</firstVisit_A>
+	<firstVisit_B>Please continue to make more donations.  They will bring you luck and wealth during your visits to Tamagotchi Town.</firstVisit_B>
+	<secondVisit_A>Thank you so much. Tell me, have you had the opportunity to visit all the new areas of Tamagotchi Town?</secondVisit_A>
+	<secondVisit_B>Please accept this gift as a sign of my appreciation.  Please visit me again for another gift..</secondVisit_B>
+	<thirdVisit_A>Thank you!! I am pleased to crown you an honorary citizen of Tamagotchi Town.</thirdVisit_A>
+	<thirdVisit_B>Please accept this final gift as a sign of my appreciation.</thirdVisit_B>
+	<fourthVisit_A>It’s so good to see you again.</fourthVisit_A>
+	<fourthVisit_B>Join me in our year-long celebration of  “livin’ the Tamagotchi Life!”</fourthVisit_B>
+</kingsCastle>
+
+<!--//***********************************************************************************-->
+
+<travelAgency>
+	<welcome_1>Hi, welcome to the Tama-Travel Agency. Where would you like to travel?</welcome_1>
+	<welcome_2>We currently have fun-filled packages to Canada, New York, Japan, Africa, and France.</welcome_2>
+	<welcome_3>Look through our Gotchi-catalogs for more information!</welcome_3>
+	<welcome_4>Welcome back!!  Did you enjoy your trip?  Here’s a postcard to help you remember your experience!.</welcome_4>
+	<reserve>reserve</reserve>
+	<canada>CANADA</canada>
+	<newyork>NEWYORK</newyork>
+	<japan>JAPAN</japan>
+	<africa>AFRICA</africa>
+	<france>FRANCE</france>
+	<help>I'd like to go here</help>
+</travelAgency>
+
+<!--//***********************************************************************************-->
+
+<movieTheatre>
+	<tickettalk_1>Please step right up and purchase a ticket for our newest release, featuring your favorite Tamagotchi characters!</tickettalk_1>
+	<tickettalk_2>reserve</tickettalk_2>
+	<tickettalk_3>Good choice; that's a great movie!  Here's your Tama-ticket.</tickettalk_3>
+	<tickettalk_4>Enjoy the show! And, don't forget to buy some Gotchi snacks from the concession stand!</tickettalk_4>
+</movieTheatre>
+
+<!--//***********************************************************************************-->
+
+<schoolTeacher>
+	<welcome_1_1>Welcome to Tamagotchi Town Elementary School. We have many fun activities to enjoy during your visit.</welcome_1_1>
+	<welcome_2_1>Welcome back.  Have you picked up your cap and gown for the graduation ceremony yet?</welcome_2_1>
+</schoolTeacher>
+
+<!--//***********************************************************************************-->
+
+<preschoolTeacher>
+	<welcome_1_1>Welcome to the Tama Town Kindergarten. We like to have fun while learning new things.</welcome_1_1>
+	<welcome_2_1>It is so good to see you!  You have grown so much. Please come visit us again soon.</welcome_2_1>
+	<welcome_1_2>reserve</welcome_1_2>
+	<welcome_2_2>reserve</welcome_2_2>
+</preschoolTeacher>
+
+<!--//***********************************************************************************-->
+
+<officeReception>
+	<welcome_1_1>Hello!
+	Welcome to work.
+	I hope you find many fun things to do at your job today!</welcome_1_1>
+	<welcome_2_1>reserve</welcome_2_1>
+</officeReception>
+
+<!--//***********************************************************************************-->
+<foodcourtWelcome>reserve</foodcourtWelcome>
+
+<!--//***********************************************************************************-->
+
+</welcome_text>
+
+
+<!--//***********************************************************************************-->
+<!--//***********************************************************************************-->
+<!--//***********************************************************************************-->
+
+
+<helpText>
+	
+	<mallHelp>You can purchase items that are on sale in the mall and store them in your V4 toy! 
+1. First, pick an item you'd like to buy. If you click on the item, it will be stored in your shopping list.  You can store up to 10 items on your list during your visit to Tamagotchi Town.
+2. Then, when you’re ready to leave Tamagotchi Town, simply LOGOUT.  You’ll then be able to view your shopping list along with a password for each item that you’ve decided to purchase.
+3.  While the list is on-screen, go to your Tamagotchi toy, and keep pressing the (A) button until you get to the Games/Activity icon, then press the (B) button to select it. Then, press the (B) button to select "Password," and press the (B) button again to confirm.
+4. Now you can enter the 10-digit passwords for each item by using the (A) and (B) buttons. Once you're done entering each of the passwords, press the (B) button to confirm that you want to really buy these items. 
+5. After that, you can go back and view your Gotchi-prizes in the "Item" list on your Tamagotchi. 
+</mallHelp>
+	
+	<travelHelp>Before you can visit your favorite destination, you'll need to purchase a ticket from the Shopkeeper in your Tamagotchi toy. On occasion, he will offer Tama-tickets for sale. Here's how to buy a ticket when they become available:
+1. On your toy, go to the Games/Activity icon, and press the (B) button to select it.
+2. Then, use the (B) button to select "Shop" and again to buy a plane ticket. You'll then see your Tamagotchi take a plane trip!
+3. After your Tamagotchi comes back from the trip, you can earn a souvenir and postcard from your trip.
+4. Return to the Tama Travel Agency to view your postcard and to receive your souvenir!
+</travelHelp>
+	
+	<limitItemsInfo> The maximum number of collectable items during each trip to Tamagotchi Town is 10.  To collect or purchase more items, you’ll have to LOGOUT of Tamagotchi Town and then LOGIN again with a new LOGIN number. 
+</limitItemsInfo>
+	
+	<limitPointsInfo>The maximum number of Gotchi points you can earn during each trip to Tamagotchi Town is 9900.  To earn more Gotchi points, you’ll have to LOGOUT of Tamagotchi Town and then LOGIN again with a new LOGIN number.
+</limitPointsInfo>
+	
+	<limitGrandParentInfo> Unfortunately, your Tamagotchi is in a 1st or 2nd generation and doesn’t yet have grandparents.  But, please make sure to make a return visit once you’ve reached a 3rd generation or higher!</limitGrandParentInfo>
+	
+	<limitParentInfo> Unfortunately, your Tamagotchi is still in a 1st generation and doesn’t yet have parents.  But, please make sure to make a return visit once you’ve reached a 2nd generation or higher!</limitParentInfo>
+	
+	<limitPreSchoolInfo>Unfortunately, your Tamagotchi pet is not at the right age to attend classes at Kindergarten.  Please come back to play once you are a toddler!</limitPreSchoolInfo>
+	
+	<limitSchoolInfo>Right now, your Tamagotchi is not at the right age for attending school.  Please come back to play after you enter elementary school.</limitSchoolInfo>
+	
+	<limitOfficeInfo>Due to security measures, we can only allow those who have received an official offer of employment to enter the work building.  Please come back when you’ve completed your interview process.</limitOfficeInfo>
+	
+	<loginHelp>Your USERNAME is incorrect.  Please enter the same username as your V4 Tamagotchi toy. Valid characters are “A-Z, !, ? and space(s).”
+Select PC from the Connection/Communication menu on your V4 Tamagotchi toy and input the LOGIN password displayed on-screen.
+Valid characters are “0-9 and A-F.”
+IMPORTANT:  Do NOT press any buttons on your toy until you have finished your visit in Tamagotchi Town; you will then need to enter a LOGOUT password.
+</loginHelp>
+	
+	<logoutHelp>Enter the 14-digit LOGOUT password displayed here in your V4 Tamagotchi toy.</logoutHelp>
+	
+	<itemPasswordtHelp>To store your items in your Tamagotchi toy, enter the 10-digit passwords listed here in the “Password” entry menu of your Tamagotchi toy.
+</itemPasswordtHelp>
+	
+</helpText>
+
+
+</root>

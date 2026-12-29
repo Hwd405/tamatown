@@ -1,0 +1,65 @@
+﻿	<!-- 2007/2/26- ABE Tatsuya -->
+	<!-- 2007/2/12- NAGAI Yuji -->
+
+<?xml version="1.0"?>
+<shell_text>
+
+	<!-- Sound ON or OFF, interface -->
+	<text shell_name="xml_sound" quote="ΗΧΟΣ" />
+	<text shell_name="xml_on" quote="ON " />
+	<text shell_name="xml_off" quote="OFF" />
+	
+	<text shell_name="xml_enter_tama" quote="Παρακαλώ άνοιξε το παιχνίδι Tamagotchi V4" />
+	<text shell_name="xml_username" quote="USER NAME " />
+	<text shell_name="xml_uname_guide" quote="Πληκτρολόγησε το ίδιο USER NAME που χρησιμοποιείς στο παιχνίδι Tamagotchi V4" />
+	<text shell_name="xml_loginpassword" quote="ΠΛΗΚΤΡΟΛΟΓΗΣΕ ΤΟΝ ΚΩΔΙΚΟ LOGIN" />
+	<text shell_name="xml_loginpwd_guide" quote="Ο κωδικός είναι ένας συνδυασμός των ψηφίων 0-9 και των γραμμάτων Α-F (ανέτρεξε στο παιχνίδι V4 για τον δικό σου κωδικό LOGIN)." />
+	<text shell_name="xml_logoutpassword" quote="ΚΩΔΙΚΟΣ LOGOUT" />
+	<text shell_name="xml_login" quote="LOGIN " />
+	<text shell_name="xml_logout" quote="LOGOUT " />
+	<text shell_name="xml_enter" quote="ΑΠΟΔΟΧΗ" />
+	<text shell_name="xml_retry" quote="ΕΠΑΝΑΛΗΨΗ" />
+	<text shell_name="xml_please" quote="ΠΑΡΑΚΑΛΩ ΠΕΡΙΜΕΝΕΤΕ" />
+	<text shell_name="xml_sorry_pop" quote="ΣΥΓΓΝΩΜΗ "/>
+	<text shell_name="xml_sorry" quote="ΛΥΠΑΜΑΙ Ο ΚΩΔΙΚΟΣ ΕΙΝΑΙ ΛΑΝΘΑΣΜΕΝΟΣ"/>
+	<text shell_name="xml_tryagain" quote="ΔΟΚΙΜΑΣΕ ΠΑΛΙ" />
+	<text shell_name="xml_close" quote="ΚΛΕΙΣΙΜΟ"/>
+	<text shell_name="xml_close_lc" quote="κλείσιμο"/>
+	<text shell_name="xml_ok" quote="OK" />
+	<text shell_name="xml_cancel" quote="ΑΚΥΡΩΣΗ" />
+	<text shell_name="xml_back" quote="ΠΙΣΩ" />
+	<text shell_name="xml_caution" quote="ΠΡΟΣΟΧΗ" />
+	<text shell_name="xml_getpass" quote="ΠΑΡΕ ΤΟΝ ΚΩΔΙΚΟ" />
+	<text shell_name="xml_getpassport" quote="ΠΑΡΕ ΤΟ ΔΙΑΒΑΤΗΡΙΟ" />
+	<text shell_name="xml_getsouvenir" quote="ΠΑΡΕ ΤΟ ΕΝΘΥΜΙΟ" />
+	<text shell_name="xml_getitem" quote="ΠΑΡΕ ΤΟ ΑΝΤΙΚΕΙΜΕΝΟ" />
+	<text shell_name="xml_getpoint" quote="ΠΑΡΕ ΤΟΥΣ GOTCHI ΠΟΝΤΟΥΣ" />
+	<text shell_name="xml_points" quote="βαθμοί" />
+	<text shell_name="xml_error" quote="ΛΑΘΟΣ, ΠΑΡΑΚΑΛΩ ΔΟΚΙΜΑΣΕ ΠΑΛΙ" />
+	<text shell_name="xml_login_pwd_error" quote="Ο ΚΩΔΙΚΟΣ LOGIN ΕΙΝΑΙ ΛΑΝΘΑΣΜΕΝΟΣ, ΠΑΡΑΚΑΛΩ ΔΟΚΙΜΑΣΕ ΠΑΛΙ" />
+	<text shell_name="xml_login_connect_error" quote="ΛΑΘΟΣ, ΑΠΟΣΥΝΔΕΣΗ" />
+	<text shell_name="xml_passwordvoiderror" quote="Παρακαλώ, πληκτρολόγησε τον κωδικό ΕΙΣΟΔΟΥ" />
+	<text shell_name="xml_reallylogout" quote="Θέλεις πραγματικά να κάνεις LOGOUT;" />
+	<text shell_name="xml_logoutpasswdintotama" quote="Παρακαλώ πληκτρολόγησε αυτόν τον ΚΩΔΙΚΟ LOGOUT στο παιχνίδι Tamagotchi V4 που έχεις στην κατοχή σου." />
+	<text shell_name="xml_entercautionlogoutpasswd" quote="Πληκτρολόγησες σωστά τον κωδικό LOGOUT;" />
+	<text shell_name="xml_itempassword" quote=" ΚΩΔΙΚΟΣ ΑΝΤΙΚΕΙΜΕΝΟΥ" />
+	<text shell_name="xml_finishcaution" quote="Θέλεις πραγματικά να φύγεις;" />
+	<text shell_name="xml_yes" quote="ΝΑΙ" />
+	<text shell_name="xml_no" quote="ΟΧΙ" />
+	<text shell_name="xml_pi_points" quote="ΒΑΘΜΟΙ GOTCHI" />
+	<text shell_name="xml_pi_item" quote="ΑΝΤΙΚΕΙΜΕΝΟ" />
+	<text shell_name="xml_help" quote="ΒΟΗΘΕΙΑ" />
+	<text shell_name="xml_needhelp" quote="ΧΡΕΙΑΖΕΣΑΙ ΒΟΗΘΕΙΑ;" />
+	<text shell_name="xml_info" quote="ΠΛΗΡΟΦΟΡΙΕΣ" />
+	
+	<!-- GAME GenericButtonName -->
+	<text shell_name="xml_play" quote="ΕΚΚΙΝΗΣΗ" />
+	<text shell_name="xml_play_again" quote="ΞΑΝΑΠΑΙΞΕ" />
+	<text shell_name="xml_you_won" quote="ΚΕΡΔΙΣΕΣ" />
+	<text shell_name="xml_try_again" quote="ΔΟΚΙΜΑΣΕ ΠΑΛΙ" />
+	
+	<text shell_name="welcome_message" quote="Καλώς όρισες στην Πόλη Tamagotchi! Ελπίζουμε να σου αρέσει να επισκέπτεσαι τα τοπικά δημοφιλή στέκια και να γνωρίζεις τα αγαπημένα σου Tamagotchi. Εξερεύνησε τις διαφορετικές τοπικές περιφέρειες Gotchi, παίξε παιχνίδια και κέρδισε βραβεία Gotchi!" />
+	<text shell_name="comingsoon" quote="ΠΡΟΣΕΧΩΣ!" />
+
+</shell_text>
+

@@ -1,0 +1,116 @@
+﻿<?xml version="1.0"?>
+
+<game_text>
+
+<!--//***********************************************************************************-->
+<suitcaseGame>
+	<instructions>Θα ταξιδέψεις σύντομα; Τότε θα πρέπει να επισκεφθείς το γραφείο ταξιδίων! Έχεις αποσκευή; Εάν όχι, ας δούμε πόσο καλός-ή είσαι στην προετοιμασία μιας αποσκευής και ίσως κερδίσεις αυτή τη βαλίτσα! Για να παίξεις, διάβασε την ερώτηση, στη συνέχεια σύρε και τοποθέτησε το σωστό αντικείμενο μέσα στη βαλίτσα. Καλή επιτυχία!</instructions>
+	<start>Εκκίνηση</start>
+	<questions>
+		<question num="finish">ΟΛΑ ΤΑ ΑΝΤΙΚΕΙΜΕΝΑ ΕΧΟΥΝ ΤΟΠΟΘΕΤΗΘΕΙ ΜΕΣΑ ΣΤΗ ΒΑΛΙΤΣΑ!</question>
+		<question num="1">βάλε κάτι που κάνει θόρυβο</question>
+		<question num="2">βάλε κάτι που κυλάει</question>
+		<question num="3">βάλε κάτι για το κεφάλι σου</question>
+		<question num="4">βάλε ρούχα</question>
+		<question num="5">βάλε κάτι για βροχερό καιρό</question>
+		<question num="6">βάλε κάτι μέσα στο οποίο μπορείς να τρέξεις</question>
+		<question num="7">βάλε κάτι που μπορείς να αγκαλιάσεις σφιχτά</question>
+	</questions>
+</suitcaseGame>
+
+<!--//***********************************************************************************-->
+<raceGame>
+	<rulestxt>ΚΑΝΟΝΕΣ</rulestxt>
+	<instructions>Βρούμ! Βρούμ! Γίνε το γρηγορότερο Tamagotchi στην πίστα αγώνων Gotchi! Περίμενε το πράσινο φως. Στη συνέχεια, πίεσε το αριστερό και το δεξί βελάκι του πληκτρολογίου σου επανειλημμένα…όσο γρηγορότερα τα πιέζεις, τόσο γρηγορότερα θα τρέχει το αυτοκίνητο σου!</instructions>
+	<start>ξεκίνησε τον αγώνα</start>
+	<ready>λάβετε θέσεις</ready>
+	<set>έτοιμοι</set>
+	<go>πάμε</go>
+	<lose>Καλύτερη τύχη την επόμενη φορά!</lose>
+	<play>ΞΑΝΑΠΑΙΞΕ</play>
+</raceGame>
+
+
+<!--//***********************************************************************************-->
+<tamasaysGame>
+	<title>Ο ΤΑΜΑ ΛΕΕΙ!</title>
+	<instructions>Τα Tamagotchi λατρεύουν το χορό, ειδικά o Mametchi! Βοήθησε τo Μametchi να μάθει μερικές καινούργιες χορευτικές κινήσεις Tama. 
+1. Όταν το παιχνίδι ξεκινήσει, τα κουμπιά των χορευτικών κινήσεων θα αρχίσουν να ανάβουν. Παρακολούθησέ τα με προσοχή και προσπάθησε να θυμάσαι ποια κουμπιά ανάβουν. Πρέπει να θυμάσαι επίσης τη σωστή σειρά!
+2. Τώρα είναι η σειρά σου! Πίεσε τα κουμπιά με τη σωστή σειρά για να κάνεις το Mametchi να χορέψει. Εάν μάθεις τις κινήσεις Gotchi, θα κερδίσεις τα παπούτσια Gotchi!
+</instructions>
+	<get_ready>Eτοιμάσου!</get_ready>
+	<watch_me>ΠΑΡΑΚΟΛΟΥΘΗΣΕ ΜΕ!</watch_me>
+	<start>ΕΚΚΙΝΗΣΗ</start>
+	<spin>Στροφή Tama!</spin>
+	<jump>Πήδημα Tama!</jump>
+	<march>Βήμα Tama!</march>
+	<wavearms>Κύμα Tama!</wavearms>
+	<turn>Τώρα η σειρά σου!</turn>
+	<right_on>ΣΩΣΤΑ!</right_on>
+	<you_got_it>ΤΗΝ ΕΜΑΘΕΣ!</you_got_it>
+	<awesome>ΕΙΣΑΙ ΚΑΤΑΠΛΗΚΤΙΚΟΣ/Η!</awesome>
+	<play_again>ΞΑΝΑΠΑΙΞΕ</play_again>
+	<finish_moves>Ολοκλήρωσες όλες τις κινήσεις!</finish_moves>
+	<win>Είσαι ένας εκπληκτικός / μια εκπληκτική χορευτής /τρια Gotchi! Κέρδισες ένα βραβείο Gotchi!</win>
+	<lose>ΣΥΓΓΝΩΜΗ</lose>
+	<practice>συνέχισε την εξάσκηση…</practice>
+</tamasaysGame>
+
+
+<!--//***********************************************************************************-->
+
+<createasongGame>
+	<title>Γράψε ένα τραγούδι Gotchi</title>
+	<start>ΕΚΚΙΝΗΣΗ</start>
+	<instructions>Αυτή είναι η ευκαιρία σου να γίνεις μουσικό αστέρι! Επέλεξε την κιθάρα, τα ντραμς ή την τρομπέτα για να τα κάνεις να παίξουν ή να σιγήσουν και δημιούργησε το δικό σου τραγούδι Gotchi. Μπορείς να διαλέξεις ένα συνδυασμό ήχων ανάμεσα σε δυο διαφορετικές μελωδίες Tama επιλέγοντας το τραγούδι 1 ή 2 από το πρόγραμμα.</instructions>
+	<lose>Συνέχισε να παίζεις, θα έχεις γρήγορα μια επιτυχία!</lose>
+	<win>Ουάου, αυτή ήταν τέλεια μίξη! Βάζω στοίχημα ότι θα σου χρησίμευε ένα μικρόφωνο σαν αυτό!</win>
+	<endMix>ΤΕΛΟΣ ΜΙΞΗΣ</endMix>
+</createasongGame>
+
+
+<!--//***********************************************************************************-->
+<namethattuneGame>
+	<title>What's that Tama-Tune?</title>
+	<instructions>Do you have a good ear for music? Let's play some songs, and if you can guess correctly, you can win a CD for your Tamagotchi to listen to its' heart's content!</instructions>
+	<song1>Camptown Races</song1>
+	<song2>Hail, Hail, The Gang's All Here</song2>
+	<song3>She'll be coming around the mountain</song3>
+	<song4>Take me out to the ballpark</song4>
+	<play>Play</play>
+	<replay>replay</replay>
+	<win>You're good, you know your Tama-Tunes! Here's a CD for your Tamagotchi to listen to!</win>
+	<lose>Sorry, you didn't make enough correct guesses, let's try listening again.</lose>
+	<correct>Correct!</correct>
+	<try_again>try again</try_again>
+	<close>close</close>
+</namethattuneGame>
+
+<!--//***********************************************************************************-->
+<clawGame>
+	<title>ΤΣΙΜΠΙΔΑ</title>
+	<start>ΕΚΚΙΝΗΣΗ!</start>
+	<instructions>Εδώ έχεις τη δυνατότητα να κερδίσεις ένα καινούργιο βραβείο Gotchi για το Tamagotchi σου! Η τσιμπίδα θα κινείται ολόγυρα. Όταν νομίζεις ότι βρίσκεται πάνω από ένα σάκο με Βαθμούς Gotchi, πίεσε το κουμπί stop. Καλή τύχη!</instructions>
+	<sorry>ΣΥΓΓΝΩΜΗ</sorry>
+	<better_luck>καλή τύχη την επόμενη φορά...</better_luck>
+	<try_again>ΔΟΚΙΜΑΣΕ ΠΑΛΙ</try_again>
+	<play_again>ΠΑΙΞΕ ΞΑΝΑ</play_again>
+</clawGame>
+
+<!--//***********************************************************************************-->
+
+<ringtossGame>
+	<title>ΠΕΤΑΓΜΑ ΚΡΙΚΟΥ!</title>
+	<click_toss>ΠΙΕΣΕ ΓΙΑ ΝΑ ΕΚΤΟΞΕΥΣΕΙΣ ΤΟΝ ΚΡΙΚΟ</click_toss>
+	<start>ΕΚΚΙΝΗΣΗ!</start>
+	<instructions>Έλα! Ρίξε ένα κρίκο σε ένα κινούμενο βραβείο Gotchi για να κερδίσεις μια μοναδική λιχουδιά για το Tamagotchi σου.</instructions>
+	<sorry>ΣΥΓΓΝΩΜΗ</sorry>
+	<better_luck>καλή τύχη την επόμενη φορά</better_luck>
+	<try_again>ΔΟΚΙΜΑΣΕ ΠΑΛΙ</try_again>
+	<play_again>ΠΑΙΞΕ ΞΑΝΑ</play_again>
+</ringtossGame>
+
+
+<!--//***********************************************************************************-->
+
+</game_text>

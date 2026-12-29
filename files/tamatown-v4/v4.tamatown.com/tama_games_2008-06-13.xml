@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+	<!-- tama_games.xml -->
+
+	<!-- 2007/5/13 NAGAI Yûji 確認 -->
+	<!-- 2007/3/14 NAGAI Yûji xml構文仕様に準拠, LF保存. -->
+
+<game_text>
+
+<!--//***********************************************************************************-->
+
+<suitcaseGame>
+	<instructions>Are you taking a trip soon? You should visit the travel agency then! Do you have a suitcase? If not, let's see how good you are at packing and maybe you'll win this one! To play, read the question, then drag and drop the correct item into the suitcase. Happy packing!</instructions>
+	<start>Start</start>
+	<questions>
+		<question num="finish">ALL PACKED UP!</question>
+		<question num="1">pack something that makes noise</question>
+		<question num="2">pack something that rolls</question>
+		<question num="3">pack something for your head</question>
+		<question num="4">pack clothing</question>
+		<question num="5">pack for rainy weather</question>
+		<question num="6">pack something you can run in</question>
+		<question num="7">pack something you can hug real tight</question>
+	</questions>
+</suitcaseGame>
+
+<!--//***********************************************************************************-->
+
+<raceGame>
+	<rulestxt>RULES</rulestxt>
+	<instructions>Vroom! Vroom! Be the fastest Tamagotchi on the Gotchi raceway! Wait for the green light; then, press the left and right arrows on your keyboard repeatedly...the faster you press, the faster your car will go!</instructions>
+	<start>start the race</start>
+	<ready>ready</ready>
+	<set>set</set>
+	<go>go</go>
+	<lose>Better Luck Next Time</lose>
+	<play>PLAY AGAIN</play>
+</raceGame>
+
+<!--//***********************************************************************************-->
+
+<tamasaysGame>
+	<title>TAMA SAYS!</title>
+	<instructions>Tamagotchis love to dance, especially Mametchi! Help Mametchi learn some new Tama dance moves. 
+
+1. When the game starts, the dance move buttons will start lighting up. Pay close attention, and remember which buttons light up. Remember the right order too!
+
+2. Now it's your turn! Press the buttons in the right order to make Mametchi dance.
+
+If you've got the Gotchi-moves, you'll win the Gotchi-shoes!
+</instructions>
+	<get_ready>Get Ready!</get_ready>
+	<watch_me>WATCH ME!</watch_me>
+	<start>START</start>
+	<spin>Tama-Spin!</spin>
+	<jump>Tama-Jump!</jump>
+	<march>Tama-March!</march>
+	<wavearms>Tama-Wave!</wavearms>
+	<turn>Now Your Turn!</turn>
+	<right_on>RIGHT ON!</right_on>
+	<you_got_it>YOU GOT IT!</you_got_it>
+	<awesome>YOU ARE AWESOME!</awesome>
+	<play_again>PLAY AGAIN</play_again>
+	<finish_moves>You Finished All The Moves!</finish_moves>
+	<win>You're an awesome Gotchi-dancer! Here's your Gotchi-prize!</win>
+	<lose>SORRY</lose>
+	<practice>keep practicing...</practice>
+</tamasaysGame>
+
+<!--//***********************************************************************************-->
+
+<createasongGame>
+	<title>Create a Gotchi-Song</title>
+	<start>START</start>
+	<instructions>Here's your chance to be a star! Click on the guitar, drum, or trumpets to make them play or turn off, and create your own Gotchi-mix. You can choose from two different Tama Tunes to mix by choosing track 1 or track 2 on the DJ turntables.</instructions>
+	<lose>Keep playing, you'll have a hit soon!</lose>
+	<win>Wow, that was a cool mix! I bet you could use a mic like this!</win>
+	<endMix>END MIX</endMix>
+</createasongGame>
+
+<!--//***********************************************************************************-->
+
+<namethattuneGame>
+	<title>What's that Tama-Tune?</title>
+	<instructions>Do you have a good ear for music? Let's play some songs, and if you can guess correctly, you can win a CD for your Tamagotchi to listen to its' heart's content!</instructions>
+	<song1>Camptown Races</song1>
+	<song2>Hail, Hail, The Gang's All Here</song2>
+	<song3>She'll be coming around the mountain</song3>
+	<song4>Take me out to the ballpark</song4>
+	<play>Play</play>
+	<replay>replay</replay>
+	<win>You're good, you know your Tama-Tunes! Here's a CD for your Tamagotchi to listen to!</win>
+	<lose>Sorry, you didn't make enough correct guesses, let's try listening again.</lose>
+	<correct>Correct!</correct>
+	<try_again>try again</try_again>
+	<close>close</close>
+</namethattuneGame>
+
+<!--//***********************************************************************************-->
+
+<clawGame>
+	<title>CLAW GAME</title>
+	<start>START!</start>
+	<instructions>Here's a chance to win a new Gotchi-prize for your Tamgotchi! The claw will move around and around. When you think the claw is right on top of a Gotchi-Points bag, press the stop button. Good luck!</instructions>
+	<sorry>SORRY</sorry>
+	<better_luck>better luck next time...</better_luck>
+	<try_again>TRY AGAIN</try_again>
+	<play_again>PLAY AGAIN</play_again>
+</clawGame>
+
+<!--//***********************************************************************************-->
+
+<ringtossGame>
+	<title>RING TOSS!</title>
+	<click_toss>CLICK TO TOSS</click_toss>
+	<start>START!</start>
+	<instructions>Step right up! Toss a ring onto a moving Gotchi-prize to win a special treat for your Tamagotchi</instructions>
+	<sorry>SORRY</sorry>
+	<better_luck>better luck next time...</better_luck>
+	<try_again>TRY AGAIN</try_again>
+	<play_again>PLAY AGAIN</play_again>
+</ringtossGame>
+
+<!--//***********************************************************************************-->
+
+</game_text>

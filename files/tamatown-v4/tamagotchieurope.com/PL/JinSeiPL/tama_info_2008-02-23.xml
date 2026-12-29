@@ -1,0 +1,330 @@
+﻿	<!-- 2007/2/26 ABE Tatsuya -->
+	<!-- 2007/2/7-20 NAGAI Yuji --><!-- Please Don't saving CR+LF(Win). This file is LF(Unix) or CR(Mac). / CR+LF(Win)で保存しないこと。LF(Unix) かまたは CR(Mac) のどちらかで保存してください。-->
+
+<?xml version="1.0"?>
+<!-- tamagotchi information -->
+<info_text><!-- tamagotchi information -->
+<!--//***********************************************************************************-->
+<WalkThroughInfo><!-- TAMA TOWN -->
+
+<default>
+	<info>Historia rodziny rodziców wpływa na  rodzaj postaci Twojego nowego Tamagotchi zmieniającego się z niemowlęcia aż do młodzieńca.</info>
+	<info>Sposób w jaki opiekujesz się Twoim Tamagotchi wpływa na postać w jaką się zmieni jako dorosły, opiekuj się nim dobrze!</info>
+	<info>Punkty umiejętności, które zbierzesz wpływają na to jak Twój Tamagotchi będzie się zmieniał z nastolatka w dorosłego</info>
+	<info>Jeśli otrzymasz 3 gwiazdki fortuny, możesz wygrać więcej punktów grając w mini-gry</info>
+	<info>Jeśli otrzymasz 3 gwiazdki miłości, poziom przyjaźni będzie rósł szybciej po połączeniu z innymi Tamagotchi! </info>
+	<info>Jeśli otrzymasz 3 gwiazdki zdrowia, odporność na choroby Twojego Tamagptchi znacznie wzrośnie!</info>
+	<info>Są 4 typy Tamagotchi na planecie Tamagotchi. (Mame, Meme, Kuchi oraz Inne).</info>
+	<info>Kiedy Tamagotchi się wykluje, będzie Takim samym typem jak rodzice</info>
+</default>
+
+<200703>
+	<info>W lutym może pojawić się Bałwanek, aby cieszyć się wspaniałą, białą zimą wraz z Twoim Tamagotchi</info>
+	<info>Na przełomie marca i kwietnia w Twoim Tamagotchi może pojawić się ogromna pisanka</info>
+	<info>Tajny kod w instrukcji to BBCACCCA. Próbowałeś go wpisać?</info>
+</200703>
+<200704>
+	<info>Możesz stworzyć 3 specjalne postacie z Mametchi. Potrzebujesz do tego mieć przynajmniej 900 punktów inteligencji i 1500 wszystkich punktów.</info>
+	<info> Możesz stworzyć 3 specjalne postacie z Memetchi. Potrzebujesz do tego mieć przynajmniej 900 punktów Artystycznych i 1500 wszystkich punktów.</info>
+	<info> Możesz stworzyć 3 specjalne postacie z Kuchipatchi. Potrzebujesz do tego mieć przynajmniej 900 punktów przyjaźni i 1500 wszystkich punktów.</info>
+</200704>
+<200705>
+	<info>Odwiedzając przedszkolankę w Twoim Tamagotchi, otrzymasz różne punkty umiejętności.</info>
+	<info>Jeśli Twój Tamagotchi nie znajdzie życiowego partnera, zamieni się w Ojitchi lub Otokitchi. Jest specjalna postać zwana Oyajitchi która narodzi się z Ojitchi i Otokitchi!</info>
+	<info>Dla uczczenia przyjścia lata, zobaczysz słońce na ekranie Twojego Tamagotchi 21 lub 22 czerwca, jeśli Twój Tamagotchi jest dorosły.</info>
+</200705>
+<200706>
+	<info>31-go października zobaczysz postać Jack-o'-Lantern na ekranie Twojego Tamagotchi, jeśli jest on dorosły.</info>
+	<info>Version 4.5 ma nowe postacie, gry i zawody! Sprawdź!</info>
+	<info>24-go Grudnia o 10:30 TLT (Tamagotchi Lokalny Czas), Santaclautchi pojawi się na ekranie!</info>
+</200706
+
+<!-->-->
+</WalkThroughInfo>
+
+
+<!--//***********************************************************************************-->
+
+<foodcourtInfo>
+
+	<balloon>Tamagotchi są szczęśliwe gdy karmisz je ich ulubionym jedzeniem
+Ale są bardzo smutne  Gdy karmisz je czymś, czego 
+Nie lubią.</balloon>
+<food_info>
+	<default>
+		<info id="01" chara_name="Tsubutchi">Tsubutchi lubi mleko i nie znosi ryb</info>
+		<info id="02" chara_name="Harutchi">Harutchi uwielbia lody, ale nie lubi pizzy.</info>
+		<info id="03" chara_name="Mizutamatchi">Mizutamatchi uwielbia wisienki, ale nie lubi hamburgerów.</info>
+		<info id="04" chara_name="Puchitchi">Puchitchi lubi parfaity, ale nie lubi herbatników.</info>
+		<info id="05" chara_name="Mohitamatchi">Mohitamatchi lubi ananasy i nie lubi ziemniaków.</info>
+	</default>
+	<200702>
+		<info id="01" chara_name="Młody Mametchi, Gourmetchi, Hinotamatchi i Mametchi">Młody Mametchi, Gourmetchi, Hinotamatchi i Mametchi lubią Omlety.</info>
+		<info id="02" chara_name="Młody Memetchi, Ichigotchi i Memetchi">Młody Memetchi, Ichigotchi i Memetchi lubią Ciastka.</info>
+		<info id="03" chara_name="Młody Kuchipatchi i Kuchipatchi">Młody Kuchipatchi i Kuchipatchi wolą kukurydzę.</info>
+	</200702>
+	<200704>
+		<info id="01" chara_name="Gozarutchi">Gozarutchi lubi Hot Dogi, a nie lubi sernika.</info>
+		<info id="02" chara_name="Violetchi">Violetchi uwielbia jabłecznik, ale nie lubi Tacos.</info>
+		<info id="03" chara_name="Everyone!">Wszyscy lubią steki!</info>
+	</200704>
+	<200706>
+		<info id="01" chara_name="Ringotchi i Sebiretchi">Ringotchi i Sebiretchi lubią grill.</info>
+		<info id="02" chara_name="Młody Androtchi i Androtchi">Młody Androtchi i Androtchi lubią makaron, a nie lubią wody sodowej.</info>
+		<info id="03" chara_name="Obotchi i Minotchi">Obotchi i Minotchi uwielbiają soczki.</info>
+	</200706>
+	<200707>
+		<info id="01" chara_name="Ojitchi i Otokitchi">Ojitchi i Otokitchi lubią ziemniaki.</info>
+		<info id="02" chara_name="Obotchi, Hinotamatchi i Ponytchi">Obotchi, Hinotamatchi i Ponytchi nie lubią pączków.</info>
+		<info id="03" chara_name="Nikatchi and Otokitchi">Nikatchi i Otokitchi nie znoszą Muffinków.</info>
+		<info id="04" chara_name="Mizutamatchi and Mimitchi">Hamburgery są nie dobre dla Mizutamatchi i Mimitchi.</info>
+	</200707>
+	<200708>
+		<info id="01" chara_name="none">OMLET, RYBA I WOŁOWINA podnoszą Twój poziom inteligencji.</info>
+		<info id="02" chara_name="none">Kiedy jesz WISIENKI, HERBATNIKI I PĄCZKI, dostajesz dodatkowe punkty artystyczne.</info>
+		<info id="03" chara_name="none">KANAPKI I KUKURYDZA podnoszą poziom punktów przyjaźni.</info>
+	</200708>
+</food_info>
+
+</foodcourtInfo>
+
+
+
+
+
+<!--//***********************************************************************************-->
+
+<officeInfo><!-- Job -->
+ 
+<default>
+	<info id="01" job_name="Gotchi Bank">Praca w banku to wielka odpowiedzialność.  Wymaga inwestowania i księgowania Gotchi-punktów. Twój Tamagotchi będzie musiał nosić garnitur do pracy.
+Dobry sposób, aby dostać tą pracę, to zebrać 80 punktów w kategorii inteligencji.</info>
+	<info id="02" job_name="Tamagotchi Kwiaciarnia">Aby pracować w sklepie ogrodniczym, zbierz 20 punktów artystycznych i 50 wszystkich punktów.</info>
+	<info id="03" job_name="Tamagotchi Restauracja">Dobry kucharz Tamagotchi musi umieć gotować smaczne i zdrowe jedzenie, żeby mieszkańcy miasta Tamagotchi byli silni, zdrowi i zadowoleni!
+Twoje szanse na tą pracę wzrosną jeśli zbierzesz 80 punktów w kategorii przyjaźni.</info>
+
+</default>
+<!-- <info id="02" job_name="Kwiaciarnia">Praca w kwiaciarni wymaga układania dekoracji z kwiatków i drzew. Tworzenie pięknych bukietów może być wyzwaniem I przyjemnością!
+Aby dostać tą pracę musisz zgromadzić 80 punktów w kategorii piękności.</info>-->
+
+<200703>
+	<info id="01" job_name="Tamagotchi Szkoła">  Wszystkie Tamagotchi chodzą do szkoły, aby uczyć się ważnych i ciekawych rzeczy. Nauczyciela mają wiele wskazówek dla uczniów I przygotowują nas do różnych rodzajów pracy.
+Aby zostać nauczycielem zbierz 100 punktów inteligencji i 120 wszystkich punktów.</info>
+	<info id="02" job_name="Tamagotchi Ciastkarnia">  Szef sklepu z ciastkami Tamagotchi jest mistrzem słodyczy! Ciągle stara się wymyślać nowe ciasteczka.
+Aby pracować w ciastkarni zdobądź 100 punktów artystycznych i 120 wszystkich punktów.</info>
+	<info id="03" job_name="Tamagotchi Przedszkole"> Tamagotchi przedszkolanka jest zabawna, miła i wesoła, dlatego wszystkie dzieciaki Tamagotchi uwielbiają ją! Tutaj małe Tamagotchi bawią się z przyjaciółmi i mogą tańczyć i śpiewać przy muzyce. Zdobądź 120 punktów przyjaźni i 140 wszystkich punktów, aby dostać tą pracę.</info>
+</200703>
+<200705>
+	<info id="01" job_name="Tamagotchi Laboratorium">  Tutaj rozwijamy nowe technologie, pracujemy też nad miksturą do miniaturyzacji Tamagotchi.  Aby mieć szansę u nas pracować musisz zdobyć przynajmniej 100 punktów inteligencji i 200 wszystkich punktów.</info>
+	<info id="02" job_name="Tamagotchi Szpital">  Aby być lekarzem lub pielęgniarką musisz mieć 40 punktów inteligencji i 80 wszystkich punktów.</info>
+</200705>
+<200707>
+	<info id="01" job_name="Tamagotchi Salon fryzjerski">  Aby zostać fryzjerem, musisz mieć conajmniej 40 punktów artystycznych i 80 wszystkich punktów.</info>
+	<info id="02" job_name="Tamagotchi Kwiaciarnia">  Aby pracować w sklepie ogrodniczym, zbierz 20 punktów artystycznych i 50 wszystkich punktów.</info>
+</200707>
+<200708>
+	<info id="01" job_name="Tamagotchi Studio muzyczne">  Aby pracować w studio nagrań, musisz mieć przynajmniej 100 pynktów artystycznych i 200 wszystkich punktów.</info>
+	<info id="02" job_name="Tamagotchi Straż pożarna">  Aby zostać strażakiem, zdobądź 60 punktów przyjaźni i 120 wszystkich punktów.</info>
+</200708>
+<200709>
+	<info id="01" job_name="Tamagotchi Studio tańca">  Aby zostać tancerzem, zdobądź 100 punktów piękności i 120 wszystkich punktów.</info>
+	<info id="02" job_name="Tamagotchi Siłownia">  Aby pracować na siłowni, musisz mieć 40 punktów duchowych i 60 wszystkich punktów.</info>
+</200709>
+
+<!---->
+
+</officeInfo>
+
+<!--//***********************************************************************************-->
+
+<schoolInfo><!-- Tamagotchi Life -->
+
+<default>
+	<info id="01" jinsei_title="Flower Teacher">Ta nauczycielka wyrosła z doniczki.  Bardzo trudno ją zrozumieć, każde słowo wyśpiewuje jak śpiewaczka operowa! Uwielbia śpiewać duety z Dyrektorem Szkoły!</info>
+	<info id="02" jinsei_title="Mr. Turtlepedia">Ten nauczyciel jest wszystko-wiedzący!  Po latach zapamiętywania wielu nieistotnych faktów, zamieszkał w encyklopedii! I nikt nie może zgadnąć ile ma lat.</info>
+	<info id="03" jinsei_title="Mr. Canvas">Ten nauczyciel sztuki używa swojej twarzy jako obrazu do porozumiewania się z uczniami. Ponieważ maluje na własnej twarzy, czasami dość trudno zrozumieć o co mu chodzi!</info>
+	<info id="04" jinsei_title="none">Punkty umiejętności przydzielane są w zależności od zajęć w szkole w jakich bierzesz udział.</info>
+	<info id="05" jinsei_title="none">Graj dużo w mini-gry, żeby zdobywać punkty!</info>
+	<info id="06" jinsei_title="none">Pamiętaj, aby dobrze opiekować się Twoim Tamagotchi, żeby zebrać dużo punktów umiejętności!</info>
+	<info id="07" jinsei_title="none">Działaj! Zbierając dużo punktów umiejętności będziesz miał szansę wybrać zawód Twoich marzeń.</info>
+</default>
+
+<200703>
+	<info id="01" jinsei_title="none">Aby wybrać jedno z poniższych miejsc pracy musisz zebrać dużo punktów inteligencji: Laboratorium, Stacja TV, Szkoła, Szpital i Bank</info>
+	<info id="02" jinsei_title="none">Zbierz dużo punktów artystycznych aby dostać pracę w Sklepie Muzycznym, Odzieżowym, Ciastkarni, u Fryzjera i w Kwiaciarni.</info>
+	<info id="03" jinsei_title="none">Punkty socjalne będą przydatne w karierze w Parku Rozrywki, Przedszkolu, w Straży Pożarnej, Biurze Podróży i w Restauracji.</info>
+</200703>
+<200705>
+	<info id="01" jinsei_title="none">Aby dostać pierwszą pracę, musisz zebraqć minimum 20 punktów umiejętności jednego rodzaju i 40 wszystkich punktów.</info>
+	<info id="02" jinsei_title="none">Kiedy zbierzesz 140 punktówumiejętności jednego rodzaju i 160 wszystkich punktów,będziesz mógł wybrać dowolny zawód.</info>
+</200705>
+<200707>
+	<info id="01" jinsei_title="none">Po rozpoczęciu kariery nadal zbieraj punkty, będziesz mógł więcej zarabiać.</info>
+	<info id="02" jinsei_title="none">I graj w gry pokrewne rodzajowi kariery, aby zwiększyć zarobki.</info>
+</200707>
+
+<200708>
+	<info id="01" jinsei_title="none">Nowe Tamagotchi V4.5 ma 3 nowe miejsca pracy, których nie ma w V4:  Cyrk, Szkoła Tańca i Siłownia</info>
+	<info id="02" jinsei_title="none"> W nowym Tamagotchi V4.5 możesz grać w grę cyrkową, taneczną i gimnastczną V4.5.</info>
+	<info id="03" jinsei_title="none">Nowe Tamagotchi V4.5 zawiera również  3 nowe punkty umiejętności: zabawne, wdzięczne, i duchowe.</info>
+
+</200708>
+<!---->
+<200709>
+	<info id="01" jinsei_title="none">Wypłata jest wypłacana w 3 różnych rodzajach punktów; zarobki zależą od ilości punktów, które już zgromadziłeś.</info>
+	<info id="02" jinsei_title="none">Im więcej i częściej pracujesz, tym Twoje wynagrodzenie jest wyższe.</info>
+
+</200709>
+
+</schoolInfo>
+
+<!--//***********************************************************************************-->
+
+<!--//***********************************************************************************-->
+<townhallInfo><!-- Character info -->
+
+<default>
+	<info id="01" chara_name="Young Mametchi"> On podziwia Mametchi aby zostać jego asystentem w przyszłości. Jego wielki entuzjazm do wszystkiego sprawia, że czasami popełnia głupie błędy.</info>
+	<info id="02" chara_name="Young Memetchi">Ona adoruje Memetchi I zwraca uwagę na swój wygląd, a zwłaszcza na swoje kręcone rzęsy.</info>
+	<info id="03" chara_name="Young Kuchipatchi">Ten Tamagotchi podziwia Kuchipatchi. Zwykle jest spokojny, choć potrafi zatracić się w czymś co uwielbia robić.</info>
+	<info id="04" chara_name="Hinotamatchi"> Być może mówi trochę niewyraźnie, ale ma dobre serce. Zawsze pamięta, aby powiedzieć “Dziękuję!” ale strzela ognistymi kulami kiedy się złości; ten gorąco-głowy nie lubi wody . . . . 
+</info>
+	<info id="05" chara_name="Young Mimitchi">Ten praktyczny Tamagotchi podziwia  Mimitchi pod każdym względem i ma już gotowy plan na swoje życie. Można go często przyłapać na rozwiązywaniu zadań z arytmetyki.</info>
+	<info id="06" chara_name="Young Dorotchi">Ta Tamagotchi zawsze nosiczerwoną wstążkę i beztrosko płynie przez życie. Ona boi się ciemności i duchów.</info>
+	<info id="07" chara_name="Ichigotchi">Ichigotchi jest dobrze wykształcona jak na swój wiek; uwielbia taniec i cięgle wymyśla nowe “ruchy”.  Ale nie próbuj liczyć nasionek na jej głowie, bo ją zasmucisz!</info>
+	<info id="08" chara_name="Oniontchi">Oniontchi jest bardzo uparty, ale milutki.  Łatwo popełnia błędy i głośno płacze, kiedy okaże się, że pomylił się bardzo</info>
+	<info id="09" chara_name="Ringotchi">Dla Ringotchi wszystko jest białe lub czarne I jest niezwykle szczera. Zwykle można ją zobaczyć rywalizującą z Makiko o względy Mametchi.</info>
+	<info id="10" chara_name="Nikatchi">Nikatchi jest wrażliwy I zawsze ma uśmiech na twarzy, nawet po ciężkim dniu. Przyjaźni się z Hinatchi.</info>
+	<info id="11" chara_name="Gourmetchi">Gourmetchi ma najlepsze łóźko w całym mieście Tamagotchi.  Ze swoim zamiłowaniem do dobrego jedzenia zna wszystkie restauracje w Tama Town!</info>
+</default>
+
+<200702>
+	<info id="01" chara_name="Mametchi">Mametchi jest błyskotliwy, szczery i miły.</info>
+	<info id="02" chara_name="Memetchi">Memetchi ma wielkie błyszczące oczy. Jest również bardzo stanowcza. Potrafi podkreślić swoje zdanie, jeśli ktoś próbuje z nią dyskutować.</info>
+	<info id="03" chara_name="Kuchipatchi">Kuchipatchi jest łagodny I romantyczny. Niektórzy nawet twierdzą, że jest leniwy.</info>
+	<info id="04" chara_name="Makiko">Makiko nazywana jest “Madeleine Kirie Dotchirie” Lubi stojące, kręcone włosy. Nie znosi deszczowych dni, bo wilgoć niszczy jej misterną fryzurę!</info>
+</200702>
+<200704>
+	<info id="01" chara_name="Harutchi">Harutchi uwielbia taniec. Ma poczucie rytmu I wspaniale się porusza przy muzyce.</info>
+	<info id="02" chara_name="Zukyutchi">Zukyutchi ma wiele zapału w życiu. Ma też twarde i mocne opinie na każdy temat.</info>
+	<info id="03" chara_name="Tensaitchi">Tensaitchi jest najbardziej inteligentny. Jest bardzo dumny ze swej fryzury, którą starannie i precyzyjnie układa!</info>
+</200704>
+<200705>
+	<info id="01" chara_name="Puchitchi">Ten nerwowy Tamagotchi jest zwykle pesymistą i wydaje mu się, że wszyscy go obserwują.</info>
+	<info id="02" chara_name="Young Androtchi">Podziwia Androtchi; ma analityczny umysł i lubi techniczne i matematyczne zajęcia.</info>
+	<info id="03" chara_name="Ojyotchi">Ojyotchi rozwinęła się bardzo szybko. Jest utalentowana I mądra. Traktuj ją jak damę, ona to lubi</info>
+	<info id="04" chara_name="Maidtchi">Maidtchi ciężko pracuje, aby utrzymać swój dom w czystości; ma również powodzenie u chłopców.</info>
+</200705>
+<200706>
+	<info id="01" chara_name="Shimashimatchi">Shimashimatchi lubi wszystko w prążki. Kolekcjonuje rzeczy w paski.</info>
+	<info id="02" chara_name="Tosakatchi">Tosakatchi potrafi pięknie śpiewać. Ale jest nieśmiały i ukrywa swój talent przed innymi. Jest bardzo tajemniczy.</info>
+	<info id="03" chara_name="Togetchi">Togetchi ma reputację łobuziaka, ale w rzeczywistości jest łagodny i spokojny.</info>
+</200706>
+<200707>
+	<info id="01" chara_name="Hawainotchi">Hawainotchi jest szybkobieżnym Tamagotchi który mknie jak wiatr. Wszyscy twierdzą, że można się zmęczyć od samego patrzenia na niego!</info>
+	<info id="02" chara_name="Marotchi">Marotchi uczy się historii Japonii i wszystkich przepytuje. Jej ulubione miasto to Kyoto w Japonii. Uwielbia używać szminki.</info>
+	<info id="03" chara_name="Hawaikotchi">Hawaikotchi lubi śnić na jawie, jest również sportowcem. Dużo się śmieje i pokazuje śliczne białe ząbki.</info>
+	<info id="04" chara_name="Yattatchi">Ten Tamagotchi uwielbia żartować i opowiadać dowcipy. Zabawia wszystkich przyjaciół</info>
+</200707>
+
+<200708>
+	<info id="01" chara_name="URA-Mametchi">Ten nowy Tamagotchi jest jak błazen. Uwielbia wszystkich rozśmieszać.</info>
+	<info id="02" chara_name="URA-Memetchi">Ura-Memetchi uwielbia kolorowe przedmioty. Nosi czarujące różowe skrzydełka i perłę we włosach.</info>
+	<info id="03" chara_name="URA-Kuchipatchi">Ten nowo-przybyły Tamagotchi Town jest niezdarny. Wydaje się, że cokolwiek by nie robił zawsze się przewróci.</info>
+</200708>
+<!---->
+<200709>
+	<info id="01" chara_name="Nonbiritchi">Ptaki kochają Nonbiritchi. Budują gniazdka na jego głowie I jedzą razem z nim. Ten wyluzowany Tamagotchi niczym się nie przejmuje.</info>
+	<info id="02" chara_name="Tarakotchi">Ten nieznośny Tamagotchi jest bardzo niecierpliwy i gadatliwy.</info>
+	<info id="03" chara_name="Gozarutchi">Gozarutchi pragnie zostać Japońskim Ninja pewnego dnia. Ten nieuchwytny Tamagotchi często ćwiczy rzucanie ostrymi rzutkami do celu.</info>
+<info id="04" chara_name="URA-Violetchi">Wszyscy chłopcy uwielbiają piękne skrzydła Ura-Violetchi.  Ten Tamagotchi lubi miód!</info><!--	-->
+
+</200709>
+<200710>
+	<info id="01" chara_name="Oyajitchi">Ten trudny do znalezienia Tamagotchi Uwielbia swój kubek!</info>
+	<info id="02" chara_name="Ojitchi">Ten starszy Tamagotchi lubi samotność i często powtarza “Nie daj się małolatom!!”.</info>
+	<info id="03" chara_name="Otokitchi">Ona jest znana jako starsza Pani, która przyprowadza partnerów na życie.</info>
+<info id="04" chara_name="Samuraitchi">Ten poważnie wyglądający Tamagotchi jest naprawdę komiczny.  Jest lojalny dla swoich przyjaciół i nigdy nie złamał obietnicy.</info>
+	<!---->
+</200710>
+<200711>
+<info id="01" chara_name="Primatchi">Ta prima donna uwielbia balet, a jej ulubiony typ faceta to kulturysta!</info>
+	<info id="02" chara_name="Tenpatchi">Ten Tamagotchi szybko przebiera nóżkami. Na wszystkie spotkania pojawia się godzinę wcześniej.</info>
+	<info id="03" chara_name="Yasaguretchi">Ten buntownik kocha rock n' roll , swoje motocykle I swoją kolekcję okularów słonecznych. Spędza godzinę dziennie na układaniu włosów.</info>
+	<info id="04" chara_name="Matsuritchi">Ten Tamagotchi lubi tradycyjny Japoński styl. Stara się zawsze wmieszać się w tłum.</info>
+	<info id="05" chara_name="Mukimukitchi"> Ten muskularny Tamagotchi trenuje swoje ciało każdego dnia.  Przeglądanie się w lustrze sprawia mu przyjemność, ale ma bardzo wysoki głos!</info>
+
+
+</200711>
+
+<!---->
+
+</townhallInfo>
+
+<!--//***********************************************************************************-->
+
+<apparelInfo><!-- Mall Clothing / Item info -->
+
+<default>
+	<info id="01" item_name="none">Te przedmioty mogą być używane gdy Twój Tamagotchi jest dzieckiem.
+
+Ale jest mnóstwo innych, sprawdź je!</info>
+	<info id="02" item_name="none">Niektóre potrawy mogą zwiększyć poziom umiejętności, a nie tylko zaspokajać głód.
+Sprawdzaj poziom umiejętności, kiedy karmisz Swojego Tamagotchi.</info>
+</default>
+<200702>
+	<info id="01" item_name="none">Dorosłe postacie mogą używać JEANSÓW i SPÓDNICZEK. Kiedy noszą te ubrania mają specjalne ruchy w tańcu.</info>
+	<info id="02" item_name="none">Instrumenty (TRĄBKA, PERKUSJA, GITARA, PIANINO, I MARACASY) mogą być używane tylko przez dorosłe postacie.
+Jeśli zbierzesz jednocześnie kilku przyjaciół usłyszysz jak potrafią wspólnie muzykować!</info>
+</200702>
+<200704>
+	<info id="01" item_name="none">Król Tamagotchi przysyłając list może dołączyć bukiet lub pierścień.
+Jeśli zapakujesz te przedmioty, jako prezent dla przyjaciela, Twoje punkty przyjaźni wzrosną.</info>
+	<info id="02" item_name="none">Pierwszego dnia każdego miesiąca odbywa się specjalna impreza w centrum handlowym</info>
+	<info id="03" item_name="none">Kiedy już dostaniesz 3 podarunki od Króla Tamagotchi, możesz dostać jeszcze czwarty specjalny!</info>
+</200704>
+<200705>
+	<info id="01" item_name="none">OŁÓWEK, SKRZYNIA, ROŚLINKA I ŁOPATKA są przedmiotami jednorazowego użytku.</info>
+	<info id="02" item_name="none">Pamiętaj, że niektóre przedmioty mogą byćużywane tylko w połączeniu z innymi.
+Na przykład CD może być używana tylko wraz ze STEREO.  MAKE UP może być używany tylko z LUSTERKIEM.</info>
+</200705>
+<200706>
+	<info id="01" item_name="none">Aby zostać dobrym graczem, powinieneś dużo ćwiczyć z PIŁKĄ.</info>
+	<info id="02" item_name="none">Opiekuj się dobrze Twoim Tamagotchi!  Kiedy Twój Tamagotchi odejdzie, utracisz również wszystkie przedmioty.</info>
+</200706>
+<200707>
+	<info id="01" item_name="none">Możesz zebrać 5 różnych upominków podróżując wkoło świata: LIŚĆ KLONOWY, NY KOSZULKĘ, SUMO, WIEŻĘ EIFFELA I SŁONIA.</info>
+	<info id="02" item_name="none">Po otrzymaniu 3 przedmiotów od Króla Tamagotchi możesz również dostać KRÓLEWSKI KOSTIUM.</info>
+</200707>
+<200708>
+	<info id="01" item_name="none">Możesz zostać obdarowany BUKIETEM lub PIERŚCIENIEM przez Króla jeśli otrzymasz list z 3 sercami.</info>
+</200708>
+
+</apparelInfo>
+
+
+
+
+<!--//***********************************************************************************-->
+
+<musicInfo>
+
+<200703>
+	<info id="01" music_name="none">Nowe Tamagotchi V.4 zawierają 3 różne typy CD.  Zbierz je wszystkie!</info>
+	<info id="02" music_name="none">Kiedy zbierzesz instrumenty muzyczne, będziesz mógł grać 6 różnych melodii.</info>
+</200703>
+<200705>
+	<info id="01" music_name="none">Różne postacie Tamagotchi grają na instrumentach w różny sposób. Dźwięki instrumentów będą się zmieniać w zależności od postaci!</info>
+	<info id="02" music_name="none">Muzyka, którą grasz na instrumentach zmienia się co dwa miesiące!</info>
+</200705>
+<200707>
+	<info id="01" music_name="none">Uruchom STEREO w Twoje urodziny, a usłyszysz piosenkę HAPPY BIRTHDAY</info>
+	<info id="02" music_name="none">STEREO zagra Ci również kolędę w Boże Narodzenie</info>
+</200707>
+
+</musicInfo>
+
+
+<!--//***********************************************************************************-->
+
+</info_text>-->
