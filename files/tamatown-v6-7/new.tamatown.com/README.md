@@ -1,6 +1,19 @@
 # new.tamatown.com
 This directory tracks all recovered versions of the V6/7 version of Tamatown. This was at one point referred to as *Music City*, but the name was changed to Tamatown after the release of the Tamatown Tama-Go (V7) device.
 
+## Archival Progress
+Last updated: 2026-12-30
+
+| File type                  | Recovered   |
+| -------------------------- | ----------- |
+| General SWFs               | 7/18 (39%)  |
+| Location and menu SWFs     | 3/36 (8%)   |
+| Game and animation SWFs    | 1/19 (5%)   |
+| Individual character SWFs  | 9/225 (4%)  |
+| XML definitions            | 0/1 (0%)    |
+| Total                      | 20/299 (7%) |
+| Total (w/o chars or items) | 11/74 (15%) |
+
 ## Localisations
 Unlike the V3 and V4 Tamatowns, only one hosted version of this site existed - English and Spanish were both supported in the same Flash files, and there was split between UK English and US English. All versions tracked in this folder represent different revisions of the website.
 
