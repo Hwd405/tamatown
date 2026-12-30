@@ -6,4 +6,4 @@ It is possible that file dates for this version of Tamatown were updated across 
 The following revisions are tracked currently:
 
 * 2008-02-05
-  * This appears to have been the final update this version of Tamatown.
+  * This appears to have been the final update to this version of Tamatown.

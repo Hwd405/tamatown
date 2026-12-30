@@ -26,6 +26,8 @@ Last updated: 2026-12-30
 The following files are tracked outside of the localisations and revisions (in `common/`) due to likely large amounts of repetition:
 * `char/`
   * V3 character files.
+* `items/`
+  * Item graphic files.
 * `music/`
   * Music MP3 files. Seemed to exactly match the ones used for the V4 Tamatown.
 

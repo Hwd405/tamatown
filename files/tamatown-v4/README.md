@@ -26,5 +26,7 @@ The following files are tracked outside of the localisations and revisions (in `
   * V4 character files.
 * `char45/`
   * V4.5 character files. Likely only added upon support for V4.5 being added to the site.
+* `items/`
+  * Item graphic files.
 * `music/`
   * Music MP3 files. Seemed to exactly match the ones used for the V3 Tamatown.

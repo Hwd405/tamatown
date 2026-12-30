@@ -8,7 +8,7 @@ The following revisions are tracked currently:
 
 * 2007-06-25
 * 2008-06-13
-  * This appears to have been the final update this version of Tamatown.
+  * This appears to have been the final update to this version of Tamatown.
 
 ## Unversioned Files
 Several files are hosted in this repository in `../common/` to avoid repetition. See `../README.md` for more information.
