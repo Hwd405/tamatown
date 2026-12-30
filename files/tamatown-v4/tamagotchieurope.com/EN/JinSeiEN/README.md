@@ -1,0 +1,9 @@
+# Tamatown V4 - EN
+
+## Notable Versions
+It is possible that file dates for this version of Tamatown were updated across the board every time a single file was updated, so a modification date does not necessarily indicate that a given file was actually updated.
+
+The following revisions are tracked currently:
+
+* 2008-02-05
+  * This appears to have been the final update this version of Tamatown.

@@ -1,4 +1,4 @@
-# new.tamatown.com
+# Music City / Tamatown V7 / new.tamatown.com
 This directory tracks all recovered versions of the V6/7 version of Tamatown. This was at one point referred to as *Music City*, but the name was changed to Tamatown after the release of the Tamatown Tama-Go (V7) device.
 
 ## Archival Progress
